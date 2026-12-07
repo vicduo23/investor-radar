@@ -23,7 +23,7 @@
     "quote": null,
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:19.343Z"
+    "updatedAt": "2026-12-07T18:17:53.094Z"
   },
   "6451": {
     "ticker": "6451",
@@ -58,7 +58,7 @@
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:19.397Z"
+    "updatedAt": "2026-12-07T18:17:53.175Z"
   },
   "XFAB": {
     "ticker": "XFAB",
@@ -86,18 +86,18 @@
       "硅光子或 InP 逻辑兑现周期可能长于市场预期。"
     ],
     "quote": {
-      "c": 4.68,
-      "d": -0.05800000000000072,
-      "dp": -1.2241452089489386,
-      "pc": 4.738,
+      "c": 4.584,
+      "d": -0.2400000000000002,
+      "dp": -4.975124378109457,
+      "pc": 4.824,
       "currency": "EUR",
       "symbol": "XFAB.PA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T16:35:09.000Z"
+      "marketTime": "2026-12-07T16:35:25.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.773Z",
+    "updatedAt": "2026-12-07T18:17:30.850Z",
     "stooqSymbol": "XFAB.FR"
   },
   "SIVE": {
@@ -126,18 +126,18 @@
       "融资或股权稀释风险。"
     ],
     "quote": {
-      "c": 12.61,
-      "d": 0.049999999999998934,
-      "dp": 0.39808917197451377,
-      "pc": 12.56,
+      "c": 12.29,
+      "d": -1.0100000000000016,
+      "dp": -7.593984962406027,
+      "pc": 13.3,
       "currency": "SEK",
       "symbol": "SIVE.ST",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T16:29:50.000Z"
+      "marketTime": "2026-12-07T16:29:33.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.084Z"
+    "updatedAt": "2026-12-07T18:17:29.796Z"
   },
   "IREN": {
     "ticker": "IREN",
@@ -164,18 +164,18 @@
       "AI 转型叙事兑现不确定。"
     ],
     "quote": {
-      "c": 14.48,
-      "d": 0.870000000000001,
-      "dp": 6.392358559882447,
-      "pc": 13.61,
+      "c": 13.34,
+      "d": -1.5500000000000007,
+      "dp": -10.409670920080595,
+      "pc": 14.89,
       "currency": "USD",
       "symbol": "IREN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:07.447Z",
+    "updatedAt": "2026-12-07T18:17:33.571Z",
     "stooqSymbol": "IREN.US"
   },
   "AXTI": {
@@ -203,18 +203,18 @@
       "小盘流动性和估值波动。"
     ],
     "quote": {
-      "c": 36.7,
-      "d": 0.3300000000000054,
-      "dp": 0.9073412152873396,
-      "pc": 36.37,
+      "c": 33.64,
+      "d": -4.32,
+      "dp": -11.380400421496313,
+      "pc": 37.96,
       "currency": "USD",
       "symbol": "AXTI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.593Z",
+    "updatedAt": "2026-12-07T18:17:30.622Z",
     "stooqSymbol": "AXTI.US"
   },
   "AAOI": {
@@ -242,18 +242,18 @@
       "股价已大幅上涨后的风险收益比变化。"
     ],
     "quote": {
-      "c": 39.25,
-      "d": -1.6499999999999986,
-      "dp": -4.034229828850852,
-      "pc": 40.9,
+      "c": 35.63,
+      "d": -6.449999999999996,
+      "dp": -15.327946768060826,
+      "pc": 42.08,
       "currency": "USD",
       "symbol": "AAOI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:27.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.179Z",
+    "updatedAt": "2026-12-07T18:17:30.011Z",
     "stooqSymbol": "AAOI.US"
   },
   "SIMO": {
@@ -281,18 +281,18 @@
       "AI 服务器启动盘逻辑需要订单验证。"
     ],
     "quote": {
-      "c": 158.04,
-      "d": 8,
-      "dp": 5.3319114902692615,
-      "pc": 150.04,
+      "c": 148.185,
+      "d": -17.284999999999997,
+      "dp": -10.446002296488787,
+      "pc": 165.47,
       "currency": "USD",
       "symbol": "SIMO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:17.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:15.816Z",
+    "updatedAt": "2026-12-07T18:17:47.170Z",
     "stooqSymbol": "SIMO.US"
   },
   "INTC": {
@@ -317,18 +317,18 @@
       "竞争和资本开支压力。"
     ],
     "quote": {
-      "c": 58.51,
-      "d": 1.1099999999999994,
-      "dp": 1.9337979094076645,
-      "pc": 57.4,
+      "c": 54.84,
+      "d": -4.359999999999999,
+      "dp": -7.364864864864863,
+      "pc": 59.2,
       "currency": "USD",
       "symbol": "INTC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:36.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:10.854Z",
+    "updatedAt": "2026-12-07T18:17:39.082Z",
     "stooqSymbol": "INTC.US"
   },
   "MRVL": {
@@ -353,18 +353,18 @@
       "估值已反映较高增长预期。"
     ],
     "quote": {
-      "c": 151.91,
-      "d": 11.370000000000005,
-      "dp": 8.09022342393625,
-      "pc": 140.54,
+      "c": 146.18,
+      "d": 1.25,
+      "dp": 0.8624853377492583,
+      "pc": 144.93,
       "currency": "USD",
       "symbol": "MRVL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:28.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.036Z",
+    "updatedAt": "2026-12-07T18:17:29.715Z",
     "stooqSymbol": "MRVL.US"
   },
   "TSM": {
@@ -389,18 +389,18 @@
       "客户集中和资本开支周期。"
     ],
     "quote": {
-      "c": 358.41,
-      "d": 5.07000000000005,
-      "dp": 1.4348785871964822,
-      "pc": 353.34,
+      "c": 341.57,
+      "d": -23.80000000000001,
+      "dp": -6.513944768317051,
+      "pc": 365.37,
       "currency": "USD",
       "symbol": "TSM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:06.789Z",
+    "updatedAt": "2026-12-07T18:17:32.473Z",
     "stooqSymbol": "TSM.US"
   },
   "COHR": {
@@ -425,18 +425,18 @@
       "债务和周期性业务拖累。"
     ],
     "quote": {
-      "c": 244.3,
-      "d": 20.51000000000002,
-      "dp": 9.164842039411958,
-      "pc": 223.79,
+      "c": 239,
+      "d": -3.6399999999999864,
+      "dp": -1.5001648532805747,
+      "pc": 242.64,
       "currency": "USD",
       "symbol": "COHR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:07.333Z",
+    "updatedAt": "2026-12-07T18:17:33.424Z",
     "stooqSymbol": "COHR.US"
   },
   "RKLB": {
@@ -461,18 +461,18 @@
       "航天业务资本强度高。"
     ],
     "quote": {
-      "c": 55.93,
-      "d": 5.049999999999997,
-      "dp": 9.9253144654088,
-      "pc": 50.88,
+      "c": 53.87,
+      "d": -0.4000000000000057,
+      "dp": -0.737055463423633,
+      "pc": 54.27,
       "currency": "USD",
       "symbol": "RKLB",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:06.579Z",
+    "updatedAt": "2026-12-07T18:17:32.081Z",
     "stooqSymbol": "RKLB.US"
   },
   "AVGO": {
@@ -497,18 +497,18 @@
       "软件整合执行风险。"
     ],
     "quote": {
-      "c": 317.18,
-      "d": 4.840000000000032,
-      "dp": 1.5495933918166205,
-      "pc": 312.34,
+      "c": 309.01,
+      "d": -15.29000000000002,
+      "dp": -4.714770274437256,
+      "pc": 324.3,
       "currency": "USD",
       "symbol": "AVGO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:26.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:04.924Z",
+    "updatedAt": "2026-12-07T18:17:29.545Z",
     "stooqSymbol": "AVGO.US"
   },
   "AMZN": {
@@ -533,18 +533,18 @@
       "云竞争和监管。"
     ],
     "quote": {
-      "c": 254.52,
-      "d": 0.4000000000000057,
-      "dp": 0.15740594994491014,
-      "pc": 254.12,
+      "c": 255.02,
+      "d": -3.719999999999999,
+      "dp": -1.4377367241246033,
+      "pc": 258.74,
       "currency": "USD",
       "symbol": "AMZN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:32.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:07.946Z",
+    "updatedAt": "2026-12-07T18:17:34.373Z",
     "stooqSymbol": "AMZN.US"
   },
   "ARM": {
@@ -569,18 +569,18 @@
       "授权模式对终端周期敏感。"
     ],
     "quote": {
-      "c": 161.39,
-      "d": -10.160000000000025,
-      "dp": -5.922471582628985,
-      "pc": 171.55,
+      "c": 153.88,
+      "d": -17.439999999999998,
+      "dp": -10.179780527667521,
+      "pc": 171.32,
       "currency": "USD",
       "symbol": "ARM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:28.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:05.410Z",
+    "updatedAt": "2026-12-07T18:17:30.395Z",
     "stooqSymbol": "ARM.US"
   },
   "LASR": {
@@ -605,18 +605,18 @@
       "工业需求周期。"
     ],
     "quote": {
-      "c": 39.9,
-      "d": 3.1000000000000014,
-      "dp": 8.423913043478265,
-      "pc": 36.8,
+      "c": 38.081,
+      "d": -0.6689999999999969,
+      "dp": -1.7264516129032177,
+      "pc": 38.75,
       "currency": "USD",
       "symbol": "LASR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:19.265Z",
+    "updatedAt": "2026-12-07T18:17:53.021Z",
     "stooqSymbol": "LASR.US"
   },
   "AEHR": {
@@ -641,18 +641,18 @@
       "订单延迟和新应用验证风险。"
     ],
     "quote": {
-      "c": 51.43,
-      "d": 7.829999999999998,
-      "dp": 17.958715596330272,
-      "pc": 43.6,
+      "c": 46.51,
+      "d": 0.1599999999999966,
+      "dp": 0.345199568500532,
+      "pc": 46.35,
       "currency": "USD",
       "symbol": "AEHR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:16:42.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:09.322Z",
+    "updatedAt": "2026-12-07T18:17:36.583Z",
     "stooqSymbol": "AEHR.US"
   },
   "POET": {
@@ -677,18 +677,18 @@
       "商业化兑现不确定。"
     ],
     "quote": {
-      "c": 4.3,
-      "d": 0.41999999999999993,
-      "dp": 10.824742268041236,
-      "pc": 3.88,
+      "c": 3.915,
+      "d": -0.125,
+      "dp": -3.094059405940594,
+      "pc": 4.04,
       "currency": "USD",
       "symbol": "POET",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:27.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:07.081Z",
+    "updatedAt": "2026-12-07T18:17:32.893Z",
     "stooqSymbol": "POET.US"
   },
   "LITE": {
@@ -713,18 +713,18 @@
       "光通信周期波动。"
     ],
     "quote": {
-      "c": 577.87,
-      "d": 63.24000000000001,
-      "dp": 12.288440238618039,
-      "pc": 514.63,
+      "c": 549.36,
+      "d": -1.3799999999999955,
+      "dp": -0.25057195772959934,
+      "pc": 550.74,
       "currency": "USD",
       "symbol": "LITE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:06.490Z",
+    "updatedAt": "2026-12-07T18:17:31.933Z",
     "stooqSymbol": "LITE.US"
   },
   "GLW": {
@@ -749,397 +749,397 @@
       "AI 光纤贡献占比需要验证。"
     ],
     "quote": {
-      "c": 112.93,
-      "d": 7.8500000000000085,
-      "dp": 7.470498667681774,
-      "pc": 105.08,
+      "c": 106.72,
+      "d": -1.8799999999999955,
+      "dp": -1.731123388581948,
+      "pc": 108.6,
       "currency": "USD",
       "symbol": "GLW",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:04:03.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
     "priceTarget": null,
     "recommendation": null,
-    "updatedAt": "2026-12-07T05:55:09.143Z",
+    "updatedAt": "2026-12-07T18:17:36.320Z",
     "stooqSymbol": "GLW.US"
   },
   "TRX": {
     "ticker": "TRX",
     "name": "TRX",
     "quote": {
-      "c": 0.7899,
-      "d": -0.00009999999999998899,
-      "dp": -0.012658227848099871,
-      "pc": 0.79,
+      "c": 0.7895,
+      "d": 0.009499999999999953,
+      "dp": 1.2179487179487118,
+      "pc": 0.78,
       "currency": "USD",
       "symbol": "TRX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:14:52.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:04.836Z"
+    "updatedAt": "2026-12-07T18:17:29.319Z"
   },
   "NVDA": {
     "ticker": "NVDA",
     "name": "NVDA",
     "quote": {
-      "c": 138.81,
-      "d": -11.680000000000007,
-      "dp": -7.761313044056088,
-      "pc": 150.49,
+      "c": 129.925,
+      "d": -22.625,
+      "dp": -14.831202884300229,
+      "pc": 152.55,
       "currency": "USD",
       "symbol": "NVDA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:28.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:04.848Z"
+    "updatedAt": "2026-12-07T18:17:29.450Z"
   },
   "AMD": {
     "ticker": "AMD",
     "name": "AMD",
     "quote": {
-      "c": 451.14,
-      "d": 26.599999999999966,
-      "dp": 6.265605125547643,
-      "pc": 424.54,
+      "c": 427.19,
+      "d": -0.589999999999975,
+      "dp": -0.13792136144746717,
+      "pc": 427.78,
       "currency": "USD",
       "symbol": "AMD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:28.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:04.972Z"
+    "updatedAt": "2026-12-07T18:17:29.625Z"
   },
   "HPS-A": {
     "ticker": "HPS-A",
     "name": "HPS-A",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:05.130Z"
+    "updatedAt": "2026-12-07T18:17:29.935Z"
   },
   "AMD-": {
     "ticker": "AMD-",
     "name": "AMD-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:05.224Z"
+    "updatedAt": "2026-12-07T18:17:30.083Z"
   },
   "EWY": {
     "ticker": "EWY",
     "name": "EWY",
     "quote": {
-      "c": 148.08,
-      "d": 12.219999999999999,
-      "dp": 8.994553216546443,
-      "pc": 135.86,
+      "c": 144.045,
+      "d": -0.7050000000000125,
+      "dp": -0.48704663212436095,
+      "pc": 144.75,
       "currency": "USD",
       "symbol": "EWY",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.287Z"
+    "updatedAt": "2026-12-07T18:17:30.178Z"
   },
   "SOI": {
     "ticker": "SOI",
     "name": "SOI",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:05.332Z"
+    "updatedAt": "2026-12-07T18:17:30.320Z"
   },
   "VPG": {
     "ticker": "VPG",
     "name": "VPG",
     "quote": {
-      "c": 51.36,
-      "d": 4.950000000000003,
-      "dp": 10.665804783451849,
-      "pc": 46.41,
+      "c": 48.67,
+      "d": -1.5399999999999991,
+      "dp": -3.067118103963352,
+      "pc": 50.21,
       "currency": "USD",
       "symbol": "VPG",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:11:18.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.459Z"
+    "updatedAt": "2026-12-07T18:17:30.471Z"
   },
   "ASPI": {
     "ticker": "ASPI",
     "name": "ASPI",
     "quote": {
-      "c": 2.34,
-      "d": 0.9099999999999999,
-      "dp": 63.63636363636363,
-      "pc": 1.43,
+      "c": 2.335,
+      "d": 0.615,
+      "dp": 35.75581395348838,
+      "pc": 1.72,
       "currency": "USD",
       "symbol": "ASPI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:13.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.547Z"
+    "updatedAt": "2026-12-07T18:17:30.547Z"
   },
   "BTC": {
     "ticker": "BTC",
     "name": "BTC",
     "quote": {
-      "c": 21.54,
-      "d": -4.920000000000002,
-      "dp": -18.594104308390026,
-      "pc": 26.46,
+      "c": 21.155,
+      "d": -4.594999999999999,
+      "dp": -17.844660194174754,
+      "pc": 25.75,
       "currency": "USD",
       "symbol": "BTC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:26.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.641Z"
+    "updatedAt": "2026-12-07T18:17:30.700Z"
   },
   "LITE-": {
     "ticker": "LITE-",
     "name": "LITE-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:05.688Z"
+    "updatedAt": "2026-12-07T18:17:30.775Z"
   },
   "APH": {
     "ticker": "APH",
     "name": "APH",
     "quote": {
-      "c": 79.33,
-      "d": 4.189999999999998,
-      "dp": 5.576257652382217,
-      "pc": 75.14,
+      "c": 76.41,
+      "d": -2.8700000000000045,
+      "dp": -3.6200807265388555,
+      "pc": 79.28,
       "currency": "USD",
       "symbol": "APH",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.839Z"
+    "updatedAt": "2026-12-07T18:17:30.941Z"
   },
   "VRT": {
     "ticker": "VRT",
     "name": "VRT",
     "quote": {
-      "c": 191.54,
-      "d": 12.829999999999984,
-      "dp": 7.179228918359344,
-      "pc": 178.71,
+      "c": 174.225,
+      "d": -13.515000000000015,
+      "dp": -7.19878555449026,
+      "pc": 187.74,
       "currency": "USD",
       "symbol": "VRT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:30.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.916Z"
+    "updatedAt": "2026-12-07T18:17:31.023Z"
   },
   "STM": {
     "ticker": "STM",
     "name": "STM",
     "quote": {
-      "c": 42.53,
-      "d": 1.5200000000000031,
-      "dp": 3.706413069982939,
-      "pc": 41.01,
+      "c": 41.05,
+      "d": -0.6200000000000045,
+      "dp": -1.487880969522449,
+      "pc": 41.67,
       "currency": "USD",
       "symbol": "STM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:18.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:05.986Z"
+    "updatedAt": "2026-12-07T18:17:31.198Z"
   },
   "RDDT-": {
     "ticker": "RDDT-",
     "name": "RDDT-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:06.032Z"
+    "updatedAt": "2026-12-07T18:17:31.274Z"
   },
   "SPCE": {
     "ticker": "SPCE",
     "name": "SPCE",
     "quote": {
-      "c": 1.33,
-      "d": 0.19000000000000017,
-      "dp": 16.666666666666682,
-      "pc": 1.14,
+      "c": 1.209,
+      "d": 0.05900000000000016,
+      "dp": 5.13043478260871,
+      "pc": 1.15,
       "currency": "USD",
       "symbol": "SPCE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:03.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.081Z"
+    "updatedAt": "2026-12-07T18:17:31.352Z"
   },
   "SPCX": {
     "ticker": "SPCX",
     "name": "SPCX",
     "quote": {
-      "c": 132.01,
-      "d": -1.5800000000000125,
-      "dp": -1.1827232577288813,
-      "pc": 133.59,
+      "c": 128.465,
+      "d": -9.454999999999984,
+      "dp": -6.8554234338747,
+      "pc": 137.92,
       "currency": "USD",
       "symbol": "SPCX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:30.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.125Z"
+    "updatedAt": "2026-12-07T18:17:31.426Z"
   },
   "MSFT": {
     "ticker": "MSFT",
     "name": "MSFT",
     "quote": {
-      "c": 450,
-      "d": -42.85000000000002,
-      "dp": -8.694328903317444,
-      "pc": 492.85,
+      "c": 452.45,
+      "d": -34.75,
+      "dp": -7.132594417077176,
+      "pc": 487.2,
       "currency": "USD",
       "symbol": "MSFT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.194Z"
+    "updatedAt": "2026-12-07T18:17:31.576Z"
   },
   "AAPL-": {
     "ticker": "AAPL-",
     "name": "AAPL-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:06.287Z"
+    "updatedAt": "2026-12-07T18:17:31.650Z"
   },
   "JBL": {
     "ticker": "JBL",
     "name": "JBL",
     "quote": {
-      "c": 245.68,
-      "d": 9.77000000000001,
-      "dp": 4.14140985969226,
-      "pc": 235.91,
+      "c": 237.06,
+      "d": -8.879999999999995,
+      "dp": -3.610636740668454,
+      "pc": 245.94,
       "currency": "USD",
       "symbol": "JBL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.359Z"
+    "updatedAt": "2026-12-07T18:17:31.741Z"
   },
   "AAPL": {
     "ticker": "AAPL",
     "name": "AAPL",
     "quote": {
-      "c": 345.87,
-      "d": -12.670000000000016,
-      "dp": -3.533775868801254,
-      "pc": 358.54,
+      "c": 346.897,
+      "d": -7.103000000000009,
+      "dp": -2.0064971751412455,
+      "pc": 354,
       "currency": "USD",
       "symbol": "AAPL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.442Z"
+    "updatedAt": "2026-12-07T18:17:31.855Z"
   },
   "NBIS": {
     "ticker": "NBIS",
     "name": "NBIS",
     "quote": {
-      "c": 101.65,
-      "d": 12.190000000000012,
-      "dp": 13.626201654370682,
-      "pc": 89.46,
+      "c": 94.83,
+      "d": -0.5,
+      "dp": -0.5244938634217979,
+      "pc": 95.33,
       "currency": "USD",
       "symbol": "NBIS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.533Z"
+    "updatedAt": "2026-12-07T18:17:32.007Z"
   },
   "CRM": {
     "ticker": "CRM",
     "name": "CRM",
     "quote": {
-      "c": 180.23,
-      "d": -17.980000000000018,
-      "dp": -9.07118712476667,
-      "pc": 198.21,
+      "c": 182,
+      "d": -11.560000000000002,
+      "dp": -5.972308328166978,
+      "pc": 193.56,
       "currency": "USD",
       "symbol": "CRM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.634Z"
+    "updatedAt": "2026-12-07T18:17:32.167Z"
   },
   "FIG-": {
     "ticker": "FIG-",
     "name": "FIG-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:06.681Z"
+    "updatedAt": "2026-12-07T18:17:32.311Z"
   },
   "SNDK": {
     "ticker": "SNDK",
     "name": "SNDK",
     "quote": {
-      "c": 102.46,
-      "d": 17.099999999999994,
-      "dp": 20.032802249297088,
-      "pc": 85.36,
+      "c": 90.459,
+      "d": 0.6290000000000049,
+      "dp": 0.7002115106311977,
+      "pc": 89.83,
       "currency": "USD",
       "symbol": "SNDK",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.726Z"
+    "updatedAt": "2026-12-07T18:17:32.387Z"
   },
   "GOOGL": {
     "ticker": "GOOGL",
     "name": "GOOGL",
     "quote": {
-      "c": 285.39,
-      "d": 10.430000000000007,
-      "dp": 3.793279022403261,
-      "pc": 274.96,
+      "c": 289.34,
+      "d": -5.82000000000005,
+      "dp": -1.9718118986312678,
+      "pc": 295.16,
       "currency": "USD",
       "symbol": "GOOGL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.836Z"
+    "updatedAt": "2026-12-07T18:17:32.563Z"
   },
   "BRK-A": {
     "ticker": "BRK-A",
     "name": "BRK-A",
     "quote": {
-      "c": 873200,
-      "d": 410,
-      "dp": 0.04697579028174017,
-      "pc": 872790,
+      "c": 864158.4,
+      "d": 3358.4000000000233,
+      "dp": 0.39014869888476106,
+      "pc": 860800,
       "currency": "USD",
       "symbol": "BRK-A",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:27.000Z"
+      "marketTime": "2026-12-07T17:58:55.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.915Z"
+    "updatedAt": "2026-12-07T18:17:32.644Z"
   },
   "MU": {
     "ticker": "MU",
     "name": "MU",
     "quote": {
-      "c": 727.08,
-      "d": 80.13,
-      "dp": 12.385810340830048,
-      "pc": 646.95,
+      "c": 670.15,
+      "d": -20.31000000000006,
+      "dp": -2.9415172493699937,
+      "pc": 690.46,
       "currency": "USD",
       "symbol": "MU",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:06.983Z"
+    "updatedAt": "2026-12-07T18:17:32.734Z"
   },
   "GFS": {
     "ticker": "GFS",
     "name": "GFS",
     "quote": {
-      "c": 38.59,
-      "d": 0.8800000000000026,
-      "dp": 2.33359851498277,
-      "pc": 37.71,
+      "c": 36.52,
+      "d": -1.6199999999999974,
+      "dp": -4.24750917671735,
+      "pc": 38.14,
       "currency": "USD",
       "symbol": "GFS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:10.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.034Z"
+    "updatedAt": "2026-12-07T18:17:32.812Z"
   },
   "IQE-": {
     "ticker": "IQE-",
     "name": "IQE-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.134Z"
+    "updatedAt": "2026-12-07T18:17:33.058Z"
   },
   "LPK": {
     "ticker": "LPK",
@@ -1154,148 +1154,148 @@
       "source": "Yahoo Finance",
       "marketTime": null
     },
-    "updatedAt": "2026-12-07T05:55:07.192Z"
+    "updatedAt": "2026-12-07T18:17:33.135Z"
   },
   "ALRIB-": {
     "ticker": "ALRIB-",
     "name": "ALRIB-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.239Z"
+    "updatedAt": "2026-12-07T18:17:33.210Z"
   },
   "POET-": {
     "ticker": "POET-",
     "name": "POET-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.283Z"
+    "updatedAt": "2026-12-07T18:17:33.283Z"
   },
   "FLNC": {
     "ticker": "FLNC",
     "name": "FLNC",
     "quote": {
-      "c": 5.19,
-      "d": 0,
-      "dp": 0,
-      "pc": 5.19,
+      "c": 5.005,
+      "d": -0.2649999999999997,
+      "dp": -5.028462998102461,
+      "pc": 5.27,
       "currency": "USD",
       "symbol": "FLNC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:30.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.398Z"
+    "updatedAt": "2026-12-07T18:17:33.498Z"
   },
   "CIFR": {
     "ticker": "CIFR",
     "name": "CIFR",
     "quote": {
-      "c": 7,
-      "d": 1.3200000000000003,
-      "dp": 23.239436619718315,
-      "pc": 5.68,
+      "c": 6.785,
+      "d": 0.46499999999999986,
+      "dp": 7.357594936708859,
+      "pc": 6.32,
       "currency": "USD",
       "symbol": "CIFR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.492Z"
+    "updatedAt": "2026-12-07T18:17:33.649Z"
   },
   "SIVE-": {
     "ticker": "SIVE-",
     "name": "SIVE-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.536Z"
+    "updatedAt": "2026-12-07T18:17:33.719Z"
   },
   "NVTS": {
     "ticker": "NVTS",
     "name": "NVTS",
     "quote": {
-      "c": 8.09,
-      "d": 0.8300000000000001,
-      "dp": 11.432506887052343,
-      "pc": 7.26,
+      "c": 7.44,
+      "d": -0.019999999999999574,
+      "dp": -0.2680965147453026,
+      "pc": 7.46,
       "currency": "USD",
       "symbol": "NVTS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.580Z"
+    "updatedAt": "2026-12-07T18:17:33.818Z"
   },
   "ON": {
     "ticker": "ON",
     "name": "ON",
     "quote": {
-      "c": 66.39,
-      "d": 0.15000000000000568,
-      "dp": 0.22644927536232742,
-      "pc": 66.24,
+      "c": 64.131,
+      "d": -4.159000000000006,
+      "dp": -6.090203543710654,
+      "pc": 68.29,
       "currency": "USD",
       "symbol": "ON",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:12.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.626Z"
+    "updatedAt": "2026-12-07T18:17:33.895Z"
   },
   "XFAB-": {
     "ticker": "XFAB-",
     "name": "XFAB-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.705Z"
+    "updatedAt": "2026-12-07T18:17:33.973Z"
   },
   "POWI": {
     "ticker": "POWI",
     "name": "POWI",
     "quote": {
-      "c": 42.96,
-      "d": -0.269999999999996,
-      "dp": -0.6245662734212262,
-      "pc": 43.23,
+      "c": 41,
+      "d": -2.469999999999999,
+      "dp": -5.682079595123072,
+      "pc": 43.47,
       "currency": "USD",
       "symbol": "POWI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:16:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.761Z"
+    "updatedAt": "2026-12-07T18:17:34.064Z"
   },
   "NOK": {
     "ticker": "NOK",
     "name": "NOK",
     "quote": {
-      "c": 7.92,
-      "d": 0.33999999999999986,
-      "dp": 4.4854881266490745,
-      "pc": 7.58,
+      "c": 7.764,
+      "d": -0.1459999999999999,
+      "dp": -1.845764854614411,
+      "pc": 7.91,
       "currency": "USD",
       "symbol": "NOK",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:26.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:07.828Z"
+    "updatedAt": "2026-12-07T18:17:34.158Z"
   },
   "INTC-": {
     "ticker": "INTC-",
     "name": "INTC-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.871Z"
+    "updatedAt": "2026-12-07T18:17:34.296Z"
   },
   "MSFT-": {
     "ticker": "MSFT-",
     "name": "MSFT-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:07.993Z"
+    "updatedAt": "2026-12-07T18:17:34.463Z"
   },
   "DELL": {
     "ticker": "DELL",
     "name": "DELL",
     "quote": {
-      "c": 355.17,
-      "d": 38.210000000000036,
-      "dp": 12.055148914689564,
-      "pc": 316.96,
+      "c": 333.3,
+      "d": 4.900000000000034,
+      "dp": 1.4920828258221785,
+      "pc": 328.4,
       "currency": "USD",
       "symbol": "DELL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:03:07.000Z"
+      "marketTime": "2026-12-07T18:17:26.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.054Z"
+    "updatedAt": "2026-12-07T18:17:34.541Z"
   },
   "RPI": {
     "ticker": "RPI",
@@ -1310,22 +1310,22 @@
       "source": "Yahoo Finance",
       "marketTime": "2019-06-28T22:07:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.125Z"
+    "updatedAt": "2026-12-07T18:17:34.677Z"
   },
   "TRON": {
     "ticker": "TRON",
     "name": "TRON",
     "quote": {
-      "c": 1.5,
-      "d": 0.020000000000000018,
-      "dp": 1.3513513513513526,
-      "pc": 1.48,
+      "c": 1.475,
+      "d": -0.08499999999999996,
+      "dp": -5.448717948717946,
+      "pc": 1.56,
       "currency": "USD",
       "symbol": "TRON",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:25.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.173Z"
+    "updatedAt": "2026-12-07T18:17:34.755Z"
   },
   "CCXI": {
     "ticker": "CCXI",
@@ -1340,376 +1340,376 @@
       "source": "Yahoo Finance",
       "marketTime": "2026-11-04T21:00:01.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.513Z"
+    "updatedAt": "2026-12-07T18:17:41.656Z"
   },
   "TSLA": {
     "ticker": "TSLA",
     "name": "TSLA",
     "quote": {
-      "c": 410.65,
-      "d": 10.649999999999977,
-      "dp": 2.6624999999999943,
-      "pc": 400,
+      "c": 366,
+      "d": -47.73000000000002,
+      "dp": -11.536509317670948,
+      "pc": 413.73,
       "currency": "USD",
       "symbol": "TSLA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.733Z"
+    "updatedAt": "2026-12-07T18:17:35.687Z"
   },
   "META": {
     "ticker": "META",
     "name": "META",
     "quote": {
-      "c": 625.7,
-      "d": -3.259999999999991,
-      "dp": -0.518315950139912,
-      "pc": 628.96,
+      "c": 654.85,
+      "d": 21.379999999999995,
+      "dp": 3.3750611710104654,
+      "pc": 633.47,
       "currency": "USD",
       "symbol": "META",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:36.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.914Z"
+    "updatedAt": "2026-12-07T18:17:37.617Z"
   },
   "CRWV": {
     "ticker": "CRWV",
     "name": "CRWV",
     "quote": {
-      "c": 47.94,
-      "d": 3.789999999999999,
-      "dp": 8.58437146092865,
-      "pc": 44.15,
+      "c": 46.115,
+      "d": -1.8449999999999989,
+      "dp": -3.8469557964970784,
+      "pc": 47.96,
       "currency": "USD",
       "symbol": "CRWV",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:35.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.462Z"
+    "updatedAt": "2026-12-07T18:17:36.809Z"
   },
   "NBIS-": {
     "ticker": "NBIS-",
     "name": "NBIS-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.113Z"
+    "updatedAt": "2026-12-07T18:17:37.928Z"
   },
   "BE": {
     "ticker": "BE",
     "name": "BE",
     "quote": {
-      "c": 215.51,
-      "d": 52.48999999999998,
-      "dp": 32.19850325113482,
-      "pc": 163.02,
+      "c": 194.9,
+      "d": 2.480000000000018,
+      "dp": 1.288847313169119,
+      "pc": 192.42,
       "currency": "USD",
       "symbol": "BE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.968Z"
+    "updatedAt": "2026-12-07T18:17:37.691Z"
   },
   "ASX": {
     "ticker": "ASX",
     "name": "ASX",
     "quote": {
-      "c": 34.17,
-      "d": 2.830000000000002,
-      "dp": 9.029993618379075,
-      "pc": 31.34,
+      "c": 32.12,
+      "d": -1.1500000000000057,
+      "dp": -3.456567478208613,
+      "pc": 33.27,
       "currency": "USD",
       "symbol": "ASX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:45.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.928Z"
+    "updatedAt": "2026-12-07T18:17:49.009Z"
   },
   "RDDT": {
     "ticker": "RDDT",
     "name": "RDDT",
     "quote": {
-      "c": 97.39,
-      "d": 3.5600000000000023,
-      "dp": 3.7940957049984037,
-      "pc": 93.83,
+      "c": 98.44,
+      "d": 2.8400000000000034,
+      "dp": 2.9707112970711336,
+      "pc": 95.6,
       "currency": "USD",
       "symbol": "RDDT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:01:34.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.770Z"
+    "updatedAt": "2026-12-07T18:17:43.862Z"
   },
   "CBRS": {
     "ticker": "CBRS",
     "name": "CBRS",
     "quote": {
-      "c": 105.36,
-      "d": 11.120000000000005,
-      "dp": 11.799660441426152,
-      "pc": 94.24,
+      "c": 98.04,
+      "d": -1.519999999999996,
+      "dp": -1.5267175572519043,
+      "pc": 99.56,
       "currency": "USD",
       "symbol": "CBRS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:19.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.063Z"
+    "updatedAt": "2026-12-07T18:17:36.221Z"
   },
   "META-": {
     "ticker": "META-",
     "name": "META-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.307Z"
+    "updatedAt": "2026-12-07T18:17:38.238Z"
   },
   "ASML": {
     "ticker": "ASML",
     "name": "ASML",
     "quote": {
-      "c": 1323.35,
-      "d": -2.4700000000000273,
-      "dp": -0.1862997993694489,
-      "pc": 1325.82,
+      "c": 1327.99,
+      "d": 11.8599999999999,
+      "dp": 0.9011267883871577,
+      "pc": 1316.13,
       "currency": "USD",
       "symbol": "ASML",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:43.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.468Z"
+    "updatedAt": "2026-12-07T18:17:45.006Z"
   },
   "ALAB": {
     "ticker": "ALAB",
     "name": "ALAB",
     "quote": {
-      "c": 201.43,
-      "d": -5.409999999999997,
-      "dp": -2.615548249854959,
-      "pc": 206.84,
+      "c": 186.305,
+      "d": -32.94499999999999,
+      "dp": -15.026225769669324,
+      "pc": 219.25,
       "currency": "USD",
       "symbol": "ALAB",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.918Z"
+    "updatedAt": "2026-12-07T18:17:44.086Z"
   },
   "ASTS": {
     "ticker": "ASTS",
     "name": "ASTS",
     "quote": {
-      "c": 27.94,
-      "d": 1.0899999999999999,
-      "dp": 4.059590316573556,
-      "pc": 26.85,
+      "c": 26.94,
+      "d": -1.6499999999999986,
+      "dp": -5.771248688352566,
+      "pc": 28.59,
       "currency": "USD",
       "symbol": "ASTS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.862Z"
+    "updatedAt": "2026-12-07T18:17:37.471Z"
   },
   "GM": {
     "ticker": "GM",
     "name": "GM",
     "quote": {
-      "c": 84.39,
-      "d": -0.8100000000000023,
-      "dp": -0.9507042253521154,
-      "pc": 85.2,
+      "c": 84.575,
+      "d": 0.14499999999999602,
+      "dp": 0.17173990287811916,
+      "pc": 84.43,
       "currency": "USD",
       "symbol": "GM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.734Z"
+    "updatedAt": "2026-12-07T18:17:52.056Z"
   },
   "SPCX-": {
     "ticker": "SPCX-",
     "name": "SPCX-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.048Z"
+    "updatedAt": "2026-12-07T18:17:45.981Z"
   },
   "EOS-ASX": {
     "ticker": "EOS-ASX",
     "name": "EOS-ASX",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.779Z"
+    "updatedAt": "2026-12-07T18:17:52.128Z"
   },
   "SHA0": {
     "ticker": "SHA0",
     "name": "SHA0",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.822Z"
+    "updatedAt": "2026-12-07T18:17:52.202Z"
   },
   "TSLA-": {
     "ticker": "TSLA-",
     "name": "TSLA-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.038Z"
+    "updatedAt": "2026-12-07T18:17:42.547Z"
   },
   "CBRS-": {
     "ticker": "CBRS-",
     "name": "CBRS-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.865Z"
+    "updatedAt": "2026-12-07T18:17:52.271Z"
   },
   "MTSI": {
     "ticker": "MTSI",
     "name": "MTSI",
     "quote": {
-      "c": 226.35,
-      "d": 16.799999999999983,
-      "dp": 8.01717967072297,
-      "pc": 209.55,
+      "c": 221.202,
+      "d": -2.647999999999996,
+      "dp": -1.1829350011168176,
+      "pc": 223.85,
       "currency": "USD",
       "symbol": "MTSI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:22.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.258Z"
+    "updatedAt": "2026-12-07T18:17:38.166Z"
   },
   "IREN-": {
     "ticker": "IREN-",
     "name": "IREN-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:09.414Z"
+    "updatedAt": "2026-12-07T18:17:36.730Z"
   },
   "QQQ-": {
     "ticker": "QQQ-",
     "name": "QQQ-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.909Z"
+    "updatedAt": "2026-12-07T18:17:52.347Z"
   },
   "AOSL": {
     "ticker": "AOSL",
     "name": "AOSL",
     "quote": {
-      "c": 25.31,
-      "d": 0.34999999999999787,
-      "dp": 1.4022435897435812,
-      "pc": 24.96,
+      "c": 23.82,
+      "d": -3.09,
+      "dp": -11.482720178372352,
+      "pc": 26.91,
       "currency": "USD",
       "symbol": "AOSL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:45.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.960Z"
+    "updatedAt": "2026-12-07T18:17:52.420Z"
   },
   "WEN": {
     "ticker": "WEN",
     "name": "WEN",
     "quote": {
-      "c": 9.71,
-      "d": 0.9600000000000009,
-      "dp": 10.97142857142858,
-      "pc": 8.75,
+      "c": 9.7,
+      "d": 0.5199999999999996,
+      "dp": 5.664488017429189,
+      "pc": 9.18,
       "currency": "USD",
       "symbol": "WEN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:12.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.019Z"
+    "updatedAt": "2026-12-07T18:17:52.511Z"
   },
   "PLTR": {
     "ticker": "PLTR",
     "name": "PLTR",
     "quote": {
-      "c": 177.92,
-      "d": 5.75,
-      "dp": 3.339722367427543,
-      "pc": 172.17,
+      "c": 177.19,
+      "d": 8.800000000000011,
+      "dp": 5.225963537027146,
+      "pc": 168.39,
       "currency": "USD",
       "symbol": "PLTR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.678Z"
+    "updatedAt": "2026-12-07T18:17:43.707Z"
   },
   "BABA": {
     "ticker": "BABA",
     "name": "BABA",
     "quote": {
-      "c": 85.38,
-      "d": -4.300000000000011,
-      "dp": -4.794826048171288,
-      "pc": 89.68,
+      "c": 86.74,
+      "d": -1.2900000000000063,
+      "dp": -1.4654095194820018,
+      "pc": 88.03,
       "currency": "USD",
       "symbol": "BABA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:02:07.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.066Z"
+    "updatedAt": "2026-12-07T18:17:52.589Z"
   },
   "UBER": {
     "ticker": "UBER",
     "name": "UBER",
     "quote": {
-      "c": 64.56,
-      "d": -2.069999999999993,
-      "dp": -3.1067086897793685,
-      "pc": 66.63,
+      "c": 63.76,
+      "d": -2.0800000000000054,
+      "dp": -3.159173754556509,
+      "pc": 65.84,
       "currency": "USD",
       "symbol": "UBER",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.007Z"
+    "updatedAt": "2026-12-07T18:17:39.329Z"
   },
   "MXL": {
     "ticker": "MXL",
     "name": "MXL",
     "quote": {
-      "c": 46.4,
-      "d": 1.5700000000000003,
-      "dp": 3.5021191166629495,
-      "pc": 44.83,
+      "c": 43.145,
+      "d": -4.024999999999999,
+      "dp": -8.532965868136525,
+      "pc": 47.17,
       "currency": "USD",
       "symbol": "MXL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:28.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.224Z"
+    "updatedAt": "2026-12-07T18:17:34.830Z"
   },
   "TSEM": {
     "ticker": "TSEM",
     "name": "TSEM",
     "quote": {
-      "c": 133.15,
-      "d": 3.2600000000000193,
-      "dp": 2.509815998152298,
-      "pc": 129.89,
+      "c": 123.84,
+      "d": -9.849999999999994,
+      "dp": -7.367791158650605,
+      "pc": 133.69,
       "currency": "USD",
       "symbol": "TSEM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:19.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.506Z"
+    "updatedAt": "2026-12-07T18:17:38.544Z"
   },
   "KORU": {
     "ticker": "KORU",
     "name": "KORU",
     "quote": {
-      "c": 7.63,
-      "d": 1.62,
-      "dp": 26.95507487520799,
-      "pc": 6.01,
+      "c": 7.01,
+      "d": -0.20999999999999996,
+      "dp": -2.9085872576177283,
+      "pc": 7.22,
       "currency": "USD",
       "symbol": "KORU",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.118Z"
+    "updatedAt": "2026-12-07T18:17:52.670Z"
   },
   "SOXL": {
     "ticker": "SOXL",
     "name": "SOXL",
     "quote": {
-      "c": 38.2,
-      "d": 1.6300000000000026,
-      "dp": 4.457205359584366,
-      "pc": 36.57,
+      "c": 33.25,
+      "d": -6.350000000000001,
+      "dp": -16.03535353535354,
+      "pc": 39.6,
       "currency": "USD",
       "symbol": "SOXL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:51.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.170Z"
+    "updatedAt": "2026-12-07T18:17:52.821Z"
   },
   "IQE": {
     "ticker": "IQE",
@@ -1724,511 +1724,511 @@
       "source": "Yahoo Finance",
       "marketTime": null
     },
-    "updatedAt": "2026-12-07T05:55:08.970Z"
+    "updatedAt": "2026-12-07T18:17:36.070Z"
   },
   "DRAM": {
     "ticker": "DRAM",
     "name": "DRAM",
     "quote": {
-      "c": 42.23,
-      "d": 4.659999999999997,
-      "dp": 12.403513441575715,
-      "pc": 37.57,
+      "c": 39.5,
+      "d": -1.4299999999999997,
+      "dp": -3.4937698509650614,
+      "pc": 40.93,
       "currency": "USD",
       "symbol": "DRAM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.629Z"
+    "updatedAt": "2026-12-07T18:17:43.572Z"
   },
   "U": {
     "ticker": "U",
     "name": "U",
     "quote": {
-      "c": 50.02,
-      "d": -0.27999999999999403,
-      "dp": -0.5566600397614195,
-      "pc": 50.3,
+      "c": 49.45,
+      "d": -1.8699999999999974,
+      "dp": -3.643803585346838,
+      "pc": 51.32,
       "currency": "USD",
       "symbol": "U",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:04.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.220Z"
+    "updatedAt": "2026-12-07T18:17:52.896Z"
   },
   "PENDLE": {
     "ticker": "PENDLE",
     "name": "PENDLE",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.676Z"
+    "updatedAt": "2026-12-07T18:17:51.968Z"
   },
   "SIVEF": {
     "ticker": "SIVEF",
     "name": "SIVEF",
     "quote": {
-      "c": 1.21,
-      "d": -0.015000000000000124,
-      "dp": -1.2244897959183774,
-      "pc": 1.225,
+      "c": 1.17,
+      "d": -0.3800000000000001,
+      "dp": -24.51612903225807,
+      "pc": 1.55,
       "currency": "USD",
       "symbol": "SIVEF",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T17:52:40.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.358Z"
+    "updatedAt": "2026-12-07T18:17:51.484Z"
   },
   "TER": {
     "ticker": "TER",
     "name": "TER",
     "quote": {
-      "c": 235.6,
-      "d": 12.639999999999986,
-      "dp": 5.669178327951196,
-      "pc": 222.96,
+      "c": 223.53,
+      "d": -13.069999999999993,
+      "dp": -5.52409129332206,
+      "pc": 236.6,
       "currency": "USD",
       "symbol": "TER",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.264Z"
+    "updatedAt": "2026-12-07T18:17:51.266Z"
   },
   "MELI": {
     "ticker": "MELI",
     "name": "MELI",
     "quote": {
-      "c": 1479.54,
-      "d": -53.38000000000011,
-      "dp": -3.482243039428027,
-      "pc": 1532.92,
+      "c": 1472.695,
+      "d": -69.30500000000006,
+      "dp": -4.494487678339822,
+      "pc": 1542,
       "currency": "USD",
       "symbol": "MELI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.588Z"
+    "updatedAt": "2026-12-07T18:17:51.789Z"
   },
   "CCXI-": {
     "ticker": "CCXI-",
     "name": "CCXI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.632Z"
+    "updatedAt": "2026-12-07T18:17:51.894Z"
   },
   "NVDA-": {
     "ticker": "NVDA-",
     "name": "NVDA-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:08.401Z"
+    "updatedAt": "2026-12-07T18:17:35.148Z"
   },
   "COHR-": {
     "ticker": "COHR-",
     "name": "COHR-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.031Z"
+    "updatedAt": "2026-12-07T18:17:40.833Z"
   },
   "SHAZ": {
     "ticker": "SHAZ",
     "name": "SHAZ",
     "quote": {
-      "c": 23.07,
-      "d": 5.789999999999999,
-      "dp": 33.506944444444436,
-      "pc": 17.28,
+      "c": 21.65,
+      "d": 0.029999999999997584,
+      "dp": 0.13876040703051612,
+      "pc": 21.62,
       "currency": "USD",
       "symbol": "SHAZ",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.016Z"
+    "updatedAt": "2026-12-07T18:17:36.144Z"
   },
   "SKHY": {
     "ticker": "SKHY",
     "name": "SKHY",
     "quote": {
-      "c": 132.32,
-      "d": 12.819999999999993,
-      "dp": 10.728033472803341,
-      "pc": 119.5,
+      "c": 124.86,
+      "d": -2.5999999999999943,
+      "dp": -2.0398556409854027,
+      "pc": 127.46,
       "currency": "USD",
       "symbol": "SKHY",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.715Z"
+    "updatedAt": "2026-12-07T18:17:37.240Z"
   },
   "FORM": {
     "ticker": "FORM",
     "name": "FORM",
     "quote": {
-      "c": 79.83,
-      "d": 5.439999999999998,
-      "dp": 7.312810861674953,
-      "pc": 74.39,
+      "c": 76.13,
+      "d": -4.439999999999998,
+      "dp": -5.51073600595755,
+      "pc": 80.57,
       "currency": "USD",
       "symbol": "FORM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.723Z"
+    "updatedAt": "2026-12-07T18:17:50.352Z"
   },
   "GOOGL-": {
     "ticker": "GOOGL-",
     "name": "GOOGL-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.260Z"
+    "updatedAt": "2026-12-07T18:17:42.921Z"
   },
   "AMKR-": {
     "ticker": "AMKR-",
     "name": "AMKR-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.308Z"
+    "updatedAt": "2026-12-07T18:17:51.339Z"
   },
   "CXMT": {
     "ticker": "CXMT",
     "name": "CXMT",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:17.525Z"
+    "updatedAt": "2026-12-07T18:17:50.025Z"
   },
   "AAOI-": {
     "ticker": "AAOI-",
     "name": "AAOI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:09.538Z"
+    "updatedAt": "2026-12-07T18:17:36.881Z"
   },
   "CMXT": {
     "ticker": "CMXT",
     "name": "CMXT",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.550Z"
+    "updatedAt": "2026-12-07T18:17:38.622Z"
   },
   "QCOM": {
     "ticker": "QCOM",
     "name": "QCOM",
     "quote": {
-      "c": 161.97,
-      "d": -17.30000000000001,
-      "dp": -9.650248228928437,
-      "pc": 179.27,
+      "c": 155.69,
+      "d": -15.039999999999992,
+      "dp": -8.809230949452347,
+      "pc": 170.73,
       "currency": "USD",
       "symbol": "QCOM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.465Z"
+    "updatedAt": "2026-12-07T18:17:39.984Z"
   },
   "ORCL": {
     "ticker": "ORCL",
     "name": "ORCL",
     "quote": {
-      "c": 97.52,
-      "d": -9.61,
-      "dp": -8.970409782507234,
-      "pc": 107.13,
+      "c": 93.685,
+      "d": -16.754999999999995,
+      "dp": -15.17113364722926,
+      "pc": 110.44,
       "currency": "USD",
       "symbol": "ORCL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:03:14.000Z"
+      "marketTime": "2026-12-07T18:17:36.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.171Z"
+    "updatedAt": "2026-12-07T18:17:38.013Z"
   },
   "TSM-": {
     "ticker": "TSM-",
     "name": "TSM-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.173Z"
+    "updatedAt": "2026-12-07T18:17:42.771Z"
   },
   "IQEF": {
     "ticker": "IQEF",
     "name": "IQEF",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.430Z"
+    "updatedAt": "2026-12-07T18:17:51.559Z"
   },
   "HUT": {
     "ticker": "HUT",
     "name": "HUT",
     "quote": {
-      "c": 59.13,
-      "d": 6.670000000000002,
-      "dp": 12.7144491040793,
-      "pc": 52.46,
+      "c": 56.925,
+      "d": 0.5749999999999957,
+      "dp": 1.0204081632652986,
+      "pc": 56.35,
       "currency": "USD",
       "symbol": "HUT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.632Z"
+    "updatedAt": "2026-12-07T18:17:50.192Z"
   },
   "CLSK": {
     "ticker": "CLSK",
     "name": "CLSK",
     "quote": {
-      "c": 4.97,
-      "d": -0.1800000000000006,
-      "dp": -3.4951456310679725,
-      "pc": 5.15,
+      "c": 4.635,
+      "d": -0.46499999999999986,
+      "dp": -9.117647058823527,
+      "pc": 5.1,
       "currency": "USD",
       "symbol": "CLSK",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:30.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.512Z"
+    "updatedAt": "2026-12-07T18:17:45.166Z"
   },
   "WYFI": {
     "ticker": "WYFI",
     "name": "WYFI",
     "quote": {
-      "c": 10.03,
-      "d": 3.4499999999999993,
-      "dp": 52.43161094224923,
-      "pc": 6.58,
+      "c": 10.36,
+      "d": 2.6799999999999997,
+      "dp": 34.89583333333333,
+      "pc": 7.68,
       "currency": "USD",
       "symbol": "WYFI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:16:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.801Z"
+    "updatedAt": "2026-12-07T18:17:42.164Z"
   },
   "TTMI": {
     "ticker": "TTMI",
     "name": "TTMI",
     "quote": {
-      "c": 65.43,
-      "d": 2.2700000000000102,
-      "dp": 3.594046865104513,
-      "pc": 63.16,
+      "c": 61,
+      "d": -6.030000000000001,
+      "dp": -8.99597195285693,
+      "pc": 67.03,
       "currency": "USD",
       "symbol": "TTMI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.479Z"
+    "updatedAt": "2026-12-07T18:17:51.637Z"
   },
   "VSH": {
     "ticker": "VSH",
     "name": "VSH",
     "quote": {
-      "c": 24.68,
-      "d": 0.7100000000000009,
-      "dp": 2.962035878181063,
-      "pc": 23.97,
+      "c": 23.41,
+      "d": -1.7699999999999996,
+      "dp": -7.029388403494835,
+      "pc": 25.18,
       "currency": "USD",
       "symbol": "VSH",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.209Z"
+    "updatedAt": "2026-12-07T18:17:49.430Z"
   },
   "SOI-": {
     "ticker": "SOI-",
     "name": "SOI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.528Z"
+    "updatedAt": "2026-12-07T18:17:51.711Z"
   },
   "AA": {
     "ticker": "AA",
     "name": "AA",
     "quote": {
-      "c": 37.18,
-      "d": 0.8999999999999986,
-      "dp": 2.4807056229327413,
-      "pc": 36.28,
+      "c": 36.27,
+      "d": -0.19999999999999574,
+      "dp": -0.5483959418700185,
+      "pc": 36.47,
       "currency": "USD",
       "symbol": "AA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.295Z"
+    "updatedAt": "2026-12-07T18:17:49.540Z"
   },
   "BIRD": {
     "ticker": "BIRD",
     "name": "BIRD",
     "quote": {
-      "c": 1.1,
-      "d": -0.010000000000000009,
-      "dp": -0.9009009009009016,
-      "pc": 1.11,
+      "c": 1.108,
+      "d": 0.04800000000000004,
+      "dp": 4.528301886792456,
+      "pc": 1.06,
       "currency": "USD",
       "symbol": "BIRD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:08:17.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.340Z"
+    "updatedAt": "2026-12-07T18:17:49.690Z"
   },
   "GPRO": {
     "ticker": "GPRO",
     "name": "GPRO",
     "quote": {
-      "c": 0.56,
-      "d": 0.03400000000000003,
-      "dp": 6.463878326996203,
-      "pc": 0.526,
+      "c": 0.51,
+      "d": -0.02100000000000002,
+      "dp": -3.9548022598870087,
+      "pc": 0.531,
       "currency": "USD",
       "symbol": "GPRO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.390Z"
+    "updatedAt": "2026-12-07T18:17:49.763Z"
   },
   "CAPA": {
     "ticker": "CAPA",
     "name": "CAPA",
     "quote": {
-      "c": 18.7606,
-      "d": 1.5106000000000002,
-      "dp": 8.757101449275364,
-      "pc": 17.25,
+      "c": 17.96,
+      "d": -0.48999999999999844,
+      "dp": -2.6558265582655745,
+      "pc": 18.45,
       "currency": "USD",
       "symbol": "CAPA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T20:47:21.000Z"
+      "marketTime": "2026-12-07T15:15:02.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.435Z"
+    "updatedAt": "2026-12-07T18:17:49.850Z"
   },
   "SHA0-DE": {
     "ticker": "SHA0-DE",
     "name": "SHA0-DE",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:17.478Z"
+    "updatedAt": "2026-12-07T18:17:49.921Z"
   },
   "AAP": {
     "ticker": "AAP",
     "name": "AAP",
     "quote": {
-      "c": 42.98,
-      "d": -2.9200000000000017,
-      "dp": -6.361655773420482,
-      "pc": 45.9,
+      "c": 43.66,
+      "d": -0.5,
+      "dp": -1.1322463768115945,
+      "pc": 44.16,
       "currency": "USD",
       "symbol": "AAP",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.584Z"
+    "updatedAt": "2026-12-07T18:17:50.112Z"
   },
   "QQQ": {
     "ticker": "QQQ",
     "name": "QQQ",
     "quote": {
-      "c": 654.41,
-      "d": 3.419999999999959,
-      "dp": 0.5253536920689963,
-      "pc": 650.99,
+      "c": 643.42,
+      "d": -14.730000000000018,
+      "dp": -2.238091620451268,
+      "pc": 658.15,
       "currency": "USD",
       "symbol": "QQQ",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.283Z"
+    "updatedAt": "2026-12-07T18:17:44.726Z"
   },
   "SMCI": {
     "ticker": "SMCI",
     "name": "SMCI",
     "quote": {
-      "c": 24.53,
-      "d": 0.7699999999999996,
-      "dp": 3.2407407407407387,
-      "pc": 23.76,
+      "c": 23.29,
+      "d": -0.490000000000002,
+      "dp": -2.060555088309512,
+      "pc": 23.78,
       "currency": "USD",
       "symbol": "SMCI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.303Z"
+    "updatedAt": "2026-12-07T18:17:42.996Z"
   },
   "RPI-": {
     "ticker": "RPI-",
     "name": "RPI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:17.676Z"
+    "updatedAt": "2026-12-07T18:17:50.272Z"
   },
   "KEYS": {
     "ticker": "KEYS",
     "name": "KEYS",
     "quote": {
-      "c": 291.74,
-      "d": 13,
-      "dp": 4.6638444428499675,
-      "pc": 278.74,
+      "c": 288.96,
+      "d": 1.6599999999999682,
+      "dp": 0.5777932474764943,
+      "pc": 287.3,
       "currency": "USD",
       "symbol": "KEYS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:01:08.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.779Z"
+    "updatedAt": "2026-12-07T18:17:50.458Z"
   },
   "IBKR": {
     "ticker": "IBKR",
     "name": "IBKR",
     "quote": {
-      "c": 75.04,
-      "d": -3.1899999999999977,
-      "dp": -4.077719544931608,
-      "pc": 78.23,
+      "c": 75.915,
+      "d": -3.134999999999991,
+      "dp": -3.9658444022770287,
+      "pc": 79.05,
       "currency": "USD",
       "symbol": "IBKR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.839Z"
+    "updatedAt": "2026-12-07T18:17:50.575Z"
   },
   "AAON": {
     "ticker": "AAON",
     "name": "AAON",
     "quote": {
-      "c": 78.44,
-      "d": 2.539999999999992,
-      "dp": 3.3465085638998575,
-      "pc": 75.9,
+      "c": 81.355,
+      "d": 1.5050000000000097,
+      "dp": 1.8847839699436566,
+      "pc": 79.85,
       "currency": "USD",
       "symbol": "AAON",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:47.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.899Z"
+    "updatedAt": "2026-12-07T18:17:50.693Z"
   },
   "NVT": {
     "ticker": "NVT",
     "name": "NVT",
     "quote": {
-      "c": 112.09,
-      "d": 4.6200000000000045,
-      "dp": 4.298874104401232,
-      "pc": 107.47,
+      "c": 109.18,
+      "d": -3.519999999999996,
+      "dp": -3.1233362910381506,
+      "pc": 112.7,
       "currency": "USD",
       "symbol": "NVT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:48.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.954Z"
+    "updatedAt": "2026-12-07T18:17:50.776Z"
   },
   "MOD": {
     "ticker": "MOD",
     "name": "MOD",
     "quote": {
-      "c": 142.59,
-      "d": 1.740000000000009,
-      "dp": 1.2353567625133186,
-      "pc": 140.85,
+      "c": 192.07,
+      "d": 48.91,
+      "dp": 34.16457110924839,
+      "pc": 143.16,
       "currency": "USD",
       "symbol": "MOD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:30.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.915Z"
+    "updatedAt": "2026-12-07T18:17:39.172Z"
   },
   "IESC": {
     "ticker": "IESC",
     "name": "IESC",
     "quote": {
-      "c": 193.52,
-      "d": 14.880000000000024,
-      "dp": 8.329601433049723,
-      "pc": 178.64,
+      "c": 183.625,
+      "d": -7.625,
+      "dp": -3.986928104575163,
+      "pc": 191.25,
       "currency": "USD",
       "symbol": "IESC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:10.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.005Z"
+    "updatedAt": "2026-12-07T18:17:50.858Z"
   },
   "MTRS": {
     "ticker": "MTRS",
@@ -2243,232 +2243,232 @@
       "source": "Yahoo Finance",
       "marketTime": "2019-06-28T22:07:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.050Z"
+    "updatedAt": "2026-12-07T18:17:50.932Z"
   },
   "JCI": {
     "ticker": "JCI",
     "name": "JCI",
     "quote": {
-      "c": 144.29,
-      "d": 7.1299999999999955,
-      "dp": 5.198308544765235,
-      "pc": 137.16,
+      "c": 135.82,
+      "d": -3.950000000000017,
+      "dp": -2.826071403019258,
+      "pc": 139.77,
       "currency": "USD",
       "symbol": "JCI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:18.119Z"
+    "updatedAt": "2026-12-07T18:17:51.031Z"
   },
   "PRY-MI": {
     "ticker": "PRY-MI",
     "name": "PRY-MI",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.164Z"
+    "updatedAt": "2026-12-07T18:17:51.102Z"
   },
   "CRDO": {
     "ticker": "CRDO",
     "name": "CRDO",
     "quote": {
-      "c": 102.25,
-      "d": -13.319999999999993,
-      "dp": -11.525482391624118,
-      "pc": 115.57,
+      "c": 94.925,
+      "d": -25.50500000000001,
+      "dp": -21.178277837748077,
+      "pc": 120.43,
       "currency": "USD",
       "symbol": "CRDO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.986Z"
+    "updatedAt": "2026-12-07T18:17:40.757Z"
   },
   "AEVA": {
     "ticker": "AEVA",
     "name": "AEVA",
     "quote": {
-      "c": 10.82,
-      "d": 1.8399999999999999,
-      "dp": 20.489977728285076,
-      "pc": 8.98,
+      "c": 9.97,
+      "d": 0.20000000000000107,
+      "dp": 2.0470829068577387,
+      "pc": 9.77,
       "currency": "USD",
       "symbol": "AEVA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:27.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.626Z"
+    "updatedAt": "2026-12-07T18:17:37.092Z"
   },
   "LPKF": {
     "ticker": "LPKF",
     "name": "LPKF",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:18.210Z"
+    "updatedAt": "2026-12-07T18:17:51.175Z"
   },
   "CORZ": {
     "ticker": "CORZ",
     "name": "CORZ",
     "quote": {
-      "c": 11.71,
-      "d": 0.3500000000000014,
-      "dp": 3.0809859154929704,
-      "pc": 11.36,
+      "c": 11.26,
+      "d": -1.0500000000000007,
+      "dp": -8.529650690495536,
+      "pc": 12.31,
       "currency": "USD",
       "symbol": "CORZ",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.009Z"
+    "updatedAt": "2026-12-07T18:17:49.088Z"
   },
   "APLD": {
     "ticker": "APLD",
     "name": "APLD",
     "quote": {
-      "c": 14.49,
-      "d": 1.5,
-      "dp": 11.547344110854503,
-      "pc": 12.99,
+      "c": 13.585,
+      "d": -0.29499999999999993,
+      "dp": -2.12536023054755,
+      "pc": 13.88,
       "currency": "USD",
       "symbol": "APLD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.402Z"
+    "updatedAt": "2026-12-07T18:17:39.889Z"
   },
   "RIOT": {
     "ticker": "RIOT",
     "name": "RIOT",
     "quote": {
-      "c": 18.63,
-      "d": 0.9800000000000004,
-      "dp": 5.552407932011334,
-      "pc": 17.65,
+      "c": 17.64,
+      "d": -1.1899999999999977,
+      "dp": -6.319702602230472,
+      "pc": 18.83,
       "currency": "USD",
       "symbol": "RIOT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.409Z"
+    "updatedAt": "2026-12-07T18:17:38.391Z"
   },
   "KEEL": {
     "ticker": "KEEL",
     "name": "KEEL",
     "quote": {
-      "c": 1.41,
-      "d": 0,
-      "dp": 0,
-      "pc": 1.41,
+      "c": 1.355,
+      "d": -0.16500000000000004,
+      "dp": -10.855263157894738,
+      "pc": 1.52,
       "currency": "USD",
       "symbol": "KEEL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:40.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.057Z"
+    "updatedAt": "2026-12-07T18:17:49.165Z"
   },
   "BTDR": {
     "ticker": "BTDR",
     "name": "BTDR",
     "quote": {
-      "c": 3.22,
-      "d": 0.1200000000000001,
-      "dp": 3.8709677419354875,
-      "pc": 3.1,
+      "c": 2.945,
+      "d": -0.605,
+      "dp": -17.04225352112676,
+      "pc": 3.55,
       "currency": "USD",
       "symbol": "BTDR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:43.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.106Z"
+    "updatedAt": "2026-12-07T18:17:49.251Z"
   },
   "TE": {
     "ticker": "TE",
     "name": "TE",
     "quote": {
-      "c": 1.36,
-      "d": 0.040000000000000036,
-      "dp": 3.030303030303033,
-      "pc": 1.32,
+      "c": 1.295,
+      "d": -0.0050000000000001155,
+      "dp": -0.38461538461539346,
+      "pc": 1.3,
       "currency": "USD",
       "symbol": "TE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:19.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.790Z"
+    "updatedAt": "2026-12-07T18:17:39.063Z"
   },
   "HIVE": {
     "ticker": "HIVE",
     "name": "HIVE",
     "quote": {
-      "c": 1.345,
-      "d": 0.014999999999999902,
-      "dp": 1.1278195488721732,
-      "pc": 1.33,
+      "c": 1.301,
+      "d": -0.139,
+      "dp": -9.65277777777778,
+      "pc": 1.44,
       "currency": "USD",
       "symbol": "HIVE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:17.152Z"
+    "updatedAt": "2026-12-07T18:17:49.324Z"
   },
   "ALMU": {
     "ticker": "ALMU",
     "name": "ALMU",
     "quote": {
-      "c": 5.56,
-      "d": 0.20999999999999996,
-      "dp": 3.925233644859813,
-      "pc": 5.35,
+      "c": 5.25,
+      "d": -0.8200000000000003,
+      "dp": -13.509060955518951,
+      "pc": 6.07,
       "currency": "USD",
       "symbol": "ALMU",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:13.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.892Z"
+    "updatedAt": "2026-12-07T18:17:42.315Z"
   },
   "ALRIB": {
     "ticker": "ALRIB",
     "name": "ALRIB",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.861Z"
+    "updatedAt": "2026-12-07T18:17:47.243Z"
   },
   "HOOD": {
     "ticker": "HOOD",
     "name": "HOOD",
     "quote": {
-      "c": 69.06,
-      "d": 1.1400000000000006,
-      "dp": 1.6784452296819796,
-      "pc": 67.92,
+      "c": 68.475,
+      "d": -0.835000000000008,
+      "dp": -1.204732361852558,
+      "pc": 69.31,
       "currency": "USD",
       "symbol": "HOOD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.923Z"
+    "updatedAt": "2026-12-07T18:17:35.997Z"
   },
   "LYC-AX": {
     "ticker": "LYC-AX",
     "name": "LYC-AX",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:16.866Z"
+    "updatedAt": "2026-12-07T18:17:48.921Z"
   },
   "AMC": {
     "ticker": "AMC",
     "name": "AMC",
     "quote": {
-      "c": 3.29,
-      "d": 0.1499999999999999,
-      "dp": 4.777070063694264,
-      "pc": 3.14,
+      "c": 3.23,
+      "d": 0.16999999999999993,
+      "dp": 5.555555555555554,
+      "pc": 3.06,
       "currency": "USD",
       "symbol": "AMC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.733Z"
+    "updatedAt": "2026-12-07T18:17:48.707Z"
   },
   "LCRX": {
     "ticker": "LCRX",
     "name": "LCRX",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:16.777Z"
+    "updatedAt": "2026-12-07T18:17:48.777Z"
   },
   "KLA": {
     "ticker": "KLA",
@@ -2483,466 +2483,466 @@
       "source": "Yahoo Finance",
       "marketTime": null
     },
-    "updatedAt": "2026-12-07T05:55:16.822Z"
+    "updatedAt": "2026-12-07T18:17:48.851Z"
   },
   "OUST": {
     "ticker": "OUST",
     "name": "OUST",
     "quote": {
-      "c": 31.49,
-      "d": 3.259999999999998,
-      "dp": 11.54799858306765,
-      "pc": 28.23,
+      "c": 29.76,
+      "d": 0.22000000000000242,
+      "dp": 0.7447528774543075,
+      "pc": 29.54,
       "currency": "USD",
       "symbol": "OUST",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.681Z"
+    "updatedAt": "2026-12-07T18:17:48.630Z"
   },
   "KYTX": {
     "ticker": "KYTX",
     "name": "KYTX",
     "quote": {
-      "c": 4.7,
-      "d": -0.04999999999999982,
-      "dp": -1.0526315789473648,
-      "pc": 4.75,
+      "c": 4.51,
+      "d": -0.27000000000000046,
+      "dp": -5.648535564853566,
+      "pc": 4.78,
       "currency": "USD",
       "symbol": "KYTX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:16:05.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.909Z"
+    "updatedAt": "2026-12-07T18:17:47.316Z"
   },
   "PRQR": {
     "ticker": "PRQR",
     "name": "PRQR",
     "quote": {
-      "c": 1.28,
-      "d": 0.050000000000000044,
-      "dp": 4.065040650406507,
-      "pc": 1.23,
+      "c": 1.235,
+      "d": 0.015000000000000124,
+      "dp": 1.2295081967213217,
+      "pc": 1.22,
       "currency": "USD",
       "symbol": "PRQR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:08.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.953Z"
+    "updatedAt": "2026-12-07T18:17:47.392Z"
   },
   "VSTM": {
     "ticker": "VSTM",
     "name": "VSTM",
     "quote": {
-      "c": 9.08,
-      "d": 1.3200000000000003,
-      "dp": 17.01030927835052,
-      "pc": 7.76,
+      "c": 8.115,
+      "d": -0.26500000000000057,
+      "dp": -3.1622911694510805,
+      "pc": 8.38,
       "currency": "USD",
       "symbol": "VSTM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:45.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.998Z"
+    "updatedAt": "2026-12-07T18:17:47.481Z"
   },
   "CNTB": {
     "ticker": "CNTB",
     "name": "CNTB",
     "quote": {
-      "c": 0.6704,
-      "d": 0.0524,
-      "dp": 8.4789644012945,
-      "pc": 0.618,
+      "c": 0.6141,
+      "d": -0.008900000000000019,
+      "dp": -1.4285714285714317,
+      "pc": 0.623,
       "currency": "USD",
       "symbol": "CNTB",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.045Z"
+    "updatedAt": "2026-12-07T18:17:47.556Z"
   },
   "RANI": {
     "ticker": "RANI",
     "name": "RANI",
     "quote": {
-      "c": 0.6425,
-      "d": 0.04149999999999998,
-      "dp": 6.905158069883524,
-      "pc": 0.601,
+      "c": 0.5885,
+      "d": -0.024499999999999966,
+      "dp": -3.9967373572593745,
+      "pc": 0.613,
       "currency": "USD",
       "symbol": "RANI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:15:48.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.090Z"
+    "updatedAt": "2026-12-07T18:17:47.641Z"
   },
   "IVA": {
     "ticker": "IVA",
     "name": "IVA",
     "quote": {
-      "c": 3.5,
-      "d": -0.1200000000000001,
-      "dp": -3.314917127071826,
-      "pc": 3.62,
+      "c": 3.255,
+      "d": -0.45500000000000007,
+      "dp": -12.264150943396228,
+      "pc": 3.71,
       "currency": "USD",
       "symbol": "IVA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.137Z"
+    "updatedAt": "2026-12-07T18:17:47.714Z"
   },
   "SILC": {
     "ticker": "SILC",
     "name": "SILC",
     "quote": {
-      "c": 40.97,
-      "d": 14.84,
-      "dp": 56.7929582854956,
-      "pc": 26.13,
+      "c": 46.971,
+      "d": 15.300999999999995,
+      "dp": 48.313861698768534,
+      "pc": 31.67,
       "currency": "USD",
       "symbol": "SILC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:16:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.189Z"
+    "updatedAt": "2026-12-07T18:17:47.862Z"
   },
   "AMPX": {
     "ticker": "AMPX",
     "name": "AMPX",
     "quote": {
-      "c": 7.33,
-      "d": 1.17,
-      "dp": 18.993506493506494,
-      "pc": 6.16,
+      "c": 6.73,
+      "d": -0.28999999999999915,
+      "dp": -4.131054131054119,
+      "pc": 7.02,
       "currency": "USD",
       "symbol": "AMPX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:47.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.233Z"
+    "updatedAt": "2026-12-07T18:17:47.938Z"
   },
   "EOSE": {
     "ticker": "EOSE",
     "name": "EOSE",
     "quote": {
-      "c": 1.69,
-      "d": 0.31000000000000005,
-      "dp": 22.463768115942035,
-      "pc": 1.38,
+      "c": 1.58,
+      "d": 0.010000000000000009,
+      "dp": 0.6369426751592362,
+      "pc": 1.57,
       "currency": "USD",
       "symbol": "EOSE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.755Z"
+    "updatedAt": "2026-12-07T18:17:42.092Z"
   },
   "ZVRA": {
     "ticker": "ZVRA",
     "name": "ZVRA",
     "quote": {
-      "c": 9.85,
-      "d": 0.5,
-      "dp": 5.347593582887701,
-      "pc": 9.35,
+      "c": 9.7,
+      "d": 0.33999999999999986,
+      "dp": 3.6324786324786316,
+      "pc": 9.36,
       "currency": "USD",
       "symbol": "ZVRA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:12:35.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.285Z"
+    "updatedAt": "2026-12-07T18:17:48.015Z"
   },
   "INO": {
     "ticker": "INO",
     "name": "INO",
     "quote": {
-      "c": 1.51,
-      "d": -0.21999999999999997,
-      "dp": -12.716763005780345,
-      "pc": 1.73,
+      "c": 1.475,
+      "d": -0.19499999999999984,
+      "dp": -11.676646706586817,
+      "pc": 1.67,
       "currency": "USD",
       "symbol": "INO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:08.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.340Z"
+    "updatedAt": "2026-12-07T18:17:48.092Z"
   },
   "CAPR": {
     "ticker": "CAPR",
     "name": "CAPR",
     "quote": {
-      "c": 2.07,
-      "d": 0.18999999999999995,
-      "dp": 10.106382978723403,
-      "pc": 1.88,
+      "c": 1.945,
+      "d": -0.07499999999999996,
+      "dp": -3.712871287128711,
+      "pc": 2.02,
       "currency": "USD",
       "symbol": "CAPR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:09.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.387Z"
+    "updatedAt": "2026-12-07T18:17:48.166Z"
   },
   "GOSS": {
     "ticker": "GOSS",
     "name": "GOSS",
     "quote": {
-      "c": 10.53,
-      "d": -2.6500000000000004,
-      "dp": -20.1062215477997,
-      "pc": 13.18,
+      "c": 10.23,
+      "d": -1.5199999999999996,
+      "dp": -12.936170212765955,
+      "pc": 11.75,
       "currency": "USD",
       "symbol": "GOSS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:21.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.440Z"
+    "updatedAt": "2026-12-07T18:17:48.238Z"
   },
   "SLS": {
     "ticker": "SLS",
     "name": "SLS",
     "quote": {
-      "c": 18.08,
-      "d": 4.419999999999998,
-      "dp": 32.35724743777451,
-      "pc": 13.66,
+      "c": 17.39,
+      "d": 2.83,
+      "dp": 19.436813186813186,
+      "pc": 14.56,
       "currency": "USD",
       "symbol": "SLS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.487Z"
+    "updatedAt": "2026-12-07T18:17:48.315Z"
   },
   "WULF": {
     "ticker": "WULF",
     "name": "WULF",
     "quote": {
-      "c": 11.03,
-      "d": 0.2599999999999998,
-      "dp": 2.414113277623025,
-      "pc": 10.77,
+      "c": 10.345,
+      "d": -1.5649999999999995,
+      "dp": -13.140218303946261,
+      "pc": 11.91,
       "currency": "USD",
       "symbol": "WULF",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.459Z"
+    "updatedAt": "2026-12-07T18:17:38.472Z"
   },
   "OKLO": {
     "ticker": "OKLO",
     "name": "OKLO",
     "quote": {
-      "c": 19.76,
-      "d": -1.0899999999999999,
-      "dp": -5.227817745803357,
-      "pc": 20.85,
+      "c": 18.355,
+      "d": -3.285,
+      "dp": -15.18022181146026,
+      "pc": 21.64,
       "currency": "USD",
       "symbol": "OKLO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:26.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.704Z"
+    "updatedAt": "2026-12-07T18:17:42.019Z"
   },
   "SMR": {
     "ticker": "SMR",
     "name": "SMR",
     "quote": {
-      "c": 3.56,
-      "d": 0.08000000000000007,
-      "dp": 2.2988505747126458,
-      "pc": 3.48,
+      "c": 3.245,
+      "d": -0.4750000000000001,
+      "dp": -12.768817204301078,
+      "pc": 3.72,
       "currency": "USD",
       "symbol": "SMR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:25.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.533Z"
+    "updatedAt": "2026-12-07T18:17:48.387Z"
   },
   "RGTI": {
     "ticker": "RGTI",
     "name": "RGTI",
     "quote": {
-      "c": 10.675,
-      "d": 2.1450000000000014,
-      "dp": 25.14654161781948,
-      "pc": 8.53,
+      "c": 10.735,
+      "d": 1.8249999999999993,
+      "dp": 20.482603815937143,
+      "pc": 8.91,
       "currency": "USD",
       "symbol": "RGTI",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:21.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.599Z"
+    "updatedAt": "2026-12-07T18:17:35.457Z"
   },
   "QBTS": {
     "ticker": "QBTS",
     "name": "QBTS",
     "quote": {
-      "c": 9.51,
-      "d": 1.9299999999999997,
-      "dp": 25.46174142480211,
-      "pc": 7.58,
+      "c": 9.68,
+      "d": 1.5600000000000005,
+      "dp": 19.21182266009853,
+      "pc": 8.12,
       "currency": "USD",
       "symbol": "QBTS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:16.580Z"
+    "updatedAt": "2026-12-07T18:17:48.464Z"
   },
   "AMPX-": {
     "ticker": "AMPX-",
     "name": "AMPX-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:16.626Z"
+    "updatedAt": "2026-12-07T18:17:48.535Z"
   },
   "GDRZF": {
     "ticker": "GDRZF",
     "name": "GDRZF",
     "quote": {
-      "c": 4.01,
-      "d": 0.3999999999999999,
-      "dp": 11.080332409972298,
-      "pc": 3.61,
+      "c": 4.04,
+      "d": 0.25,
+      "dp": 6.596306068601583,
+      "pc": 3.79,
       "currency": "USD",
       "symbol": "GDRZF",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T15:56:35.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.763Z"
+    "updatedAt": "2026-12-07T18:17:47.084Z"
   },
   "AXTI-": {
     "ticker": "AXTI-",
     "name": "AXTI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.937Z"
+    "updatedAt": "2026-12-07T18:17:42.385Z"
   },
   "LAPTOP": {
     "ticker": "LAPTOP",
     "name": "LAPTOP",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.667Z"
+    "updatedAt": "2026-12-07T18:17:46.870Z"
   },
   "BRK-B": {
     "ticker": "BRK-B",
     "name": "BRK-B",
     "quote": {
-      "c": 581.95,
-      "d": 1.1600000000000819,
-      "dp": 0.19972795674858074,
-      "pc": 580.79,
+      "c": 577.815,
+      "d": 3.69500000000005,
+      "dp": 0.6435936737964275,
+      "pc": 574.12,
       "currency": "USD",
       "symbol": "BRK-B",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:35.000Z"
+      "marketTime": "2026-12-07T18:17:46.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.714Z"
+    "updatedAt": "2026-12-07T18:17:47.012Z"
   },
   "TRXS": {
     "ticker": "TRXS",
     "name": "TRXS",
     "quote": {
       "c": 20.0961,
-      "d": -2.113900000000001,
-      "dp": -9.517784781629901,
-      "pc": 22.21,
+      "d": -1.7039000000000009,
+      "dp": -7.816055045871563,
+      "pc": 21.8,
       "currency": "USD",
       "symbol": "TRXS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-11-27T14:47:48.000Z"
+      "marketTime": "2026-12-07T14:46:08.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.819Z"
+    "updatedAt": "2026-12-07T18:17:43.936Z"
   },
   "CSCO": {
     "ticker": "CSCO",
     "name": "CSCO",
     "quote": {
-      "c": 109.46,
-      "d": 12.419999999999987,
-      "dp": 12.79884583676833,
-      "pc": 97.04,
+      "c": 111.955,
+      "d": 13.825000000000003,
+      "dp": 14.088454091511265,
+      "pc": 98.13,
       "currency": "USD",
       "symbol": "CSCO",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.619Z"
+    "updatedAt": "2026-12-07T18:17:46.798Z"
   },
   "ESMT": {
     "ticker": "ESMT",
     "name": "ESMT",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:11.184Z"
+    "updatedAt": "2026-12-07T18:17:39.611Z"
   },
   "SNDK-": {
     "ticker": "SNDK-",
     "name": "SNDK-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.334Z"
+    "updatedAt": "2026-12-07T18:17:46.351Z"
   },
   "COST": {
     "ticker": "COST",
     "name": "COST",
     "quote": {
-      "c": 1105.04,
-      "d": 7.230000000000018,
-      "dp": 0.6585839079622174,
-      "pc": 1097.81,
+      "c": 1104.7,
+      "d": 24.970000000000027,
+      "dp": 2.312615190834748,
+      "pc": 1079.73,
       "currency": "USD",
       "symbol": "COST",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.512Z"
+    "updatedAt": "2026-12-07T18:17:46.594Z"
   },
   "PLTR-": {
     "ticker": "PLTR-",
     "name": "PLTR-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.562Z"
+    "updatedAt": "2026-12-07T18:17:46.664Z"
   },
   "NIKE": {
     "ticker": "NIKE",
     "name": "NIKE",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.426Z"
+    "updatedAt": "2026-12-07T18:17:46.502Z"
   },
   "DRAM-": {
     "ticker": "DRAM-",
     "name": "DRAM-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.291Z"
+    "updatedAt": "2026-12-07T18:17:46.280Z"
   },
   "GFS-": {
     "ticker": "GFS-",
     "name": "GFS-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:15.376Z"
+    "updatedAt": "2026-12-07T18:17:46.432Z"
   },
   "BWET": {
     "ticker": "BWET",
     "name": "BWET",
     "quote": {
-      "c": 826,
-      "d": -13.799999999999955,
-      "dp": -1.6432483924743932,
-      "pc": 839.8,
+      "c": 825.82,
+      "d": -20.989999999999895,
+      "dp": -2.4787142334171652,
+      "pc": 846.81,
       "currency": "USD",
       "symbol": "BWET",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T17:42:27.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.249Z"
+    "updatedAt": "2026-12-07T18:17:46.206Z"
   },
   "LULU": {
     "ticker": "LULU",
     "name": "LULU",
     "quote": {
-      "c": 102.56,
-      "d": -5.450000000000003,
-      "dp": -5.045829089899086,
-      "pc": 108.01,
+      "c": 99.235,
+      "d": -1.8250000000000028,
+      "dp": -1.8058579061943427,
+      "pc": 101.06,
       "currency": "USD",
       "symbol": "LULU",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.101Z"
+    "updatedAt": "2026-12-07T18:17:46.057Z"
   },
   "EQR": {
     "ticker": "EQR",
@@ -2957,55 +2957,55 @@
       "source": "Yahoo Finance",
       "marketTime": "2026-08-17T20:00:03.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.171Z"
+    "updatedAt": "2026-12-07T18:17:46.133Z"
   },
   "USDT": {
     "ticker": "USDT",
     "name": "USDT",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.644Z"
+    "updatedAt": "2026-12-07T18:17:38.830Z"
   },
   "BTT": {
     "ticker": "BTT",
     "name": "BTT",
     "quote": {
-      "c": 22.04,
-      "d": -0.14000000000000057,
-      "dp": -0.6311992786293985,
-      "pc": 22.18,
+      "c": 21.982,
+      "d": -0.1280000000000001,
+      "dp": -0.5789235639981914,
+      "pc": 22.11,
       "currency": "USD",
       "symbol": "BTT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:15:25.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.450Z"
+    "updatedAt": "2026-12-07T18:17:43.240Z"
   },
   "CRWD": {
     "ticker": "CRWD",
     "name": "CRWD",
     "quote": {
-      "c": 267.31,
-      "d": 50.110000000000014,
-      "dp": 23.07090239410682,
-      "pc": 217.2,
+      "c": 246.785,
+      "d": 11.544999999999987,
+      "dp": 4.907753783370169,
+      "pc": 235.24,
       "currency": "USD",
       "symbol": "CRWD",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.761Z"
+    "updatedAt": "2026-12-07T18:17:37.316Z"
   },
   "DRAM-..": {
     "ticker": "DRAM-..",
     "name": "DRAM-..",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.960Z"
+    "updatedAt": "2026-12-07T18:17:45.833Z"
   },
   "MELI-": {
     "ticker": "MELI-",
     "name": "MELI-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.885Z"
+    "updatedAt": "2026-12-07T18:17:45.760Z"
   },
   "PSMC": {
     "ticker": "PSMC",
@@ -3020,97 +3020,97 @@
       "source": "Yahoo Finance",
       "marketTime": "2023-06-23T19:55:07.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.841Z"
+    "updatedAt": "2026-12-07T18:17:45.689Z"
   },
   "CIEN": {
     "ticker": "CIEN",
     "name": "CIEN",
     "quote": {
-      "c": 278.01,
-      "d": 21.430000000000007,
-      "dp": 8.352170862888771,
-      "pc": 256.58,
+      "c": 269.52,
+      "d": -6.890000000000043,
+      "dp": -2.4926739264136764,
+      "pc": 276.41,
       "currency": "USD",
       "symbol": "CIEN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.560Z"
+    "updatedAt": "2026-12-07T18:17:41.732Z"
   },
   "GNRC": {
     "ticker": "GNRC",
     "name": "GNRC",
     "quote": {
-      "c": 227.56,
-      "d": 8.390000000000015,
-      "dp": 3.8280786604006094,
-      "pc": 219.17,
+      "c": 214.61,
+      "d": -4.869999999999976,
+      "dp": -2.218880991434289,
+      "pc": 219.48,
       "currency": "USD",
       "symbol": "GNRC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.012Z"
+    "updatedAt": "2026-12-07T18:17:44.307Z"
   },
   "SMTC": {
     "ticker": "SMTC",
     "name": "SMTC",
     "quote": {
-      "c": 105.37,
-      "d": 8.010000000000005,
-      "dp": 8.227198027937558,
-      "pc": 97.36,
+      "c": 100.76,
+      "d": -1.8999999999999915,
+      "dp": -1.8507695304889846,
+      "pc": 102.66,
       "currency": "USD",
       "symbol": "SMTC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:16:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.689Z"
+    "updatedAt": "2026-12-07T18:17:35.610Z"
   },
   "MP": {
     "ticker": "MP",
     "name": "MP",
     "quote": {
-      "c": 39.66,
-      "d": 3.8499999999999943,
-      "dp": 10.751186819324195,
-      "pc": 35.81,
+      "c": 37.54,
+      "d": 0.3999999999999986,
+      "dp": 1.0770059235325755,
+      "pc": 37.14,
       "currency": "USD",
       "symbol": "MP",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:32.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.314Z"
+    "updatedAt": "2026-12-07T18:17:34.980Z"
   },
   "IONQ": {
     "ticker": "IONQ",
     "name": "IONQ",
     "quote": {
-      "c": 30.99,
-      "d": 6.02,
-      "dp": 24.108930716860232,
-      "pc": 24.97,
+      "c": 31.107,
+      "d": 4.846999999999998,
+      "dp": 18.45773038842345,
+      "pc": 26.26,
       "currency": "USD",
       "symbol": "IONQ",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.553Z"
+    "updatedAt": "2026-12-07T18:17:35.385Z"
   },
   "GRRR": {
     "ticker": "GRRR",
     "name": "GRRR",
     "quote": {
-      "c": 6.85,
-      "d": -1.870000000000001,
-      "dp": -21.444954128440376,
-      "pc": 8.72,
+      "c": 6.64,
+      "d": -1.1800000000000006,
+      "dp": -15.089514066496172,
+      "pc": 7.82,
       "currency": "USD",
       "symbol": "GRRR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:19.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.444Z"
+    "updatedAt": "2026-12-07T18:17:53.251Z"
   },
   "WLAC": {
     "ticker": "WLAC",
@@ -3125,433 +3125,433 @@
       "source": "Yahoo Finance",
       "marketTime": null
     },
-    "updatedAt": "2026-12-07T05:55:19.492Z"
+    "updatedAt": "2026-12-07T18:17:53.395Z"
   },
   "VIRT": {
     "ticker": "VIRT",
     "name": "VIRT",
     "quote": {
-      "c": 60.98,
-      "d": 3.6999999999999957,
-      "dp": 6.459497206703903,
-      "pc": 57.28,
+      "c": 60.89,
+      "d": 2.759999999999998,
+      "dp": 4.747978668501631,
+      "pc": 58.13,
       "currency": "USD",
       "symbol": "VIRT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:50.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:19.548Z"
+    "updatedAt": "2026-12-07T18:17:53.487Z"
   },
   "QLCM": {
     "ticker": "QLCM",
     "name": "QLCM",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:19.590Z"
+    "updatedAt": "2026-12-07T18:17:53.559Z"
   },
   "ETHB": {
     "ticker": "ETHB",
     "name": "ETHB",
     "quote": {
-      "c": 19.77,
-      "d": -1.7199999999999989,
-      "dp": -8.003722661703112,
-      "pc": 21.49,
+      "c": 18.89,
+      "d": -2.0599999999999987,
+      "dp": -9.832935560859182,
+      "pc": 20.95,
       "currency": "USD",
       "symbol": "ETHB",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:16:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:15.005Z"
+    "updatedAt": "2026-12-07T18:17:45.910Z"
   },
   "COIN": {
     "ticker": "COIN",
     "name": "COIN",
     "quote": {
-      "c": 91.32,
-      "d": -15.720000000000013,
-      "dp": -14.686098654708532,
-      "pc": 107.04,
+      "c": 98.8,
+      "d": -5.109999999999999,
+      "dp": -4.9177172553171005,
+      "pc": 103.91,
       "currency": "USD",
       "symbol": "COIN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:44.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.797Z"
+    "updatedAt": "2026-12-07T18:17:45.617Z"
   },
   "UPWK": {
     "ticker": "UPWK",
     "name": "UPWK",
     "quote": {
-      "c": 7.7,
-      "d": -0.6299999999999999,
-      "dp": -7.563025210084032,
-      "pc": 8.33,
+      "c": 8.105,
+      "d": 0.26500000000000057,
+      "dp": 3.380102040816334,
+      "pc": 7.84,
       "currency": "USD",
       "symbol": "UPWK",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.704Z"
+    "updatedAt": "2026-12-07T18:17:45.452Z"
   },
   "PYPL": {
     "ticker": "PYPL",
     "name": "PYPL",
     "quote": {
-      "c": 57.51,
-      "d": -1.6300000000000026,
-      "dp": -2.7561717957389287,
-      "pc": 59.14,
+      "c": 57.93,
+      "d": -1.2299999999999969,
+      "dp": -2.0791075050709886,
+      "pc": 59.16,
       "currency": "USD",
       "symbol": "PYPL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:40.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.750Z"
+    "updatedAt": "2026-12-07T18:17:45.539Z"
   },
   "MU-": {
     "ticker": "MU-",
     "name": "MU-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.400Z"
+    "updatedAt": "2026-12-07T18:17:44.915Z"
   },
   "CRWV-": {
     "ticker": "CRWV-",
     "name": "CRWV-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.326Z"
+    "updatedAt": "2026-12-07T18:17:44.837Z"
   },
   "SPY": {
     "ticker": "SPY",
     "name": "SPY",
     "quote": {
-      "c": 728.08,
-      "d": -0.2400000000000091,
-      "dp": -0.032952548330405465,
-      "pc": 728.32,
+      "c": 720.66,
+      "d": -12.259999999999991,
+      "dp": -1.6727610107515132,
+      "pc": 732.92,
       "currency": "USD",
       "symbol": "SPY",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:41.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.531Z"
+    "updatedAt": "2026-12-07T18:17:43.418Z"
   },
   "AKAM": {
     "ticker": "AKAM",
     "name": "AKAM",
     "quote": {
-      "c": 108.82,
-      "d": 18.19999999999999,
-      "dp": 20.083866696093562,
-      "pc": 90.62,
+      "c": 107.99,
+      "d": 13.89,
+      "dp": 14.760892667375133,
+      "pc": 94.1,
       "currency": "USD",
       "symbol": "AKAM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.146Z"
+    "updatedAt": "2026-12-07T18:17:44.540Z"
   },
   "AKAM-": {
     "ticker": "AKAM-",
     "name": "AKAM-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.189Z"
+    "updatedAt": "2026-12-07T18:17:44.616Z"
   },
   "SUBWAY": {
     "ticker": "SUBWAY",
     "name": "SUBWAY",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.056Z"
+    "updatedAt": "2026-12-07T18:17:44.382Z"
   },
   "SPY-": {
     "ticker": "SPY-",
     "name": "SPY-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:14.100Z"
+    "updatedAt": "2026-12-07T18:17:44.464Z"
   },
   "BAC": {
     "ticker": "BAC",
     "name": "BAC",
     "quote": {
-      "c": 46.8,
-      "d": -2.270000000000003,
-      "dp": -4.62604442632974,
-      "pc": 49.07,
+      "c": 46.676,
+      "d": -1.9639999999999986,
+      "dp": -4.037828947368418,
+      "pc": 48.64,
       "currency": "USD",
       "symbol": "BAC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:43.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.591Z"
+    "updatedAt": "2026-12-07T18:17:45.266Z"
   },
   "LIN": {
     "ticker": "LIN",
     "name": "LIN",
     "quote": {
-      "c": 528.92,
-      "d": -3.6900000000000546,
-      "dp": -0.692814629841733,
-      "pc": 532.61,
+      "c": 522.69,
+      "d": -7.649999999999977,
+      "dp": -1.4424708677452156,
+      "pc": 530.34,
       "currency": "USD",
       "symbol": "LIN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:35.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:14.657Z"
+    "updatedAt": "2026-12-07T18:17:45.369Z"
   },
   "FLEX": {
     "ticker": "FLEX",
     "name": "FLEX",
     "quote": {
-      "c": 73.98,
-      "d": 4.210000000000008,
-      "dp": 6.034112082556985,
-      "pc": 69.77,
+      "c": 69.7,
+      "d": -5.569999999999993,
+      "dp": -7.4000265710110185,
+      "pc": 75.27,
       "currency": "USD",
       "symbol": "FLEX",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:36.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.965Z"
+    "updatedAt": "2026-12-07T18:17:44.229Z"
   },
   "FN": {
     "ticker": "FN",
     "name": "FN",
     "quote": {
-      "c": 323.13,
-      "d": 15.54000000000002,
-      "dp": 5.052179849800066,
-      "pc": 307.59,
+      "c": 308.295,
+      "d": -17.774999999999977,
+      "dp": -5.451283466740263,
+      "pc": 326.07,
       "currency": "USD",
       "symbol": "FN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:01.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.408Z"
+    "updatedAt": "2026-12-07T18:17:41.509Z"
   },
   "JST": {
     "ticker": "JST",
     "name": "JST",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:09.366Z"
+    "updatedAt": "2026-12-07T18:17:36.660Z"
   },
   "SNAP": {
     "ticker": "SNAP",
     "name": "SNAP",
     "quote": {
-      "c": 5.37,
-      "d": 0.17999999999999972,
-      "dp": 3.4682080924855434,
-      "pc": 5.19,
+      "c": 5.335,
+      "d": -0.01499999999999968,
+      "dp": -0.28037383177569497,
+      "pc": 5.35,
       "currency": "USD",
       "symbol": "SNAP",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:01:18.000Z"
+      "marketTime": "2026-12-07T18:17:27.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.865Z"
+    "updatedAt": "2026-12-07T18:17:44.010Z"
   },
   "KOSPI": {
     "ticker": "KOSPI",
     "name": "KOSPI",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.217Z"
+    "updatedAt": "2026-12-07T18:17:42.842Z"
   },
   "RMBS": {
     "ticker": "RMBS",
     "name": "RMBS",
     "quote": {
-      "c": 77.62,
-      "d": 4.210000000000008,
-      "dp": 5.734913499523237,
-      "pc": 73.41,
+      "c": 77.73,
+      "d": 1.5799999999999983,
+      "dp": 2.0748522652659203,
+      "pc": 76.15,
       "currency": "USD",
       "symbol": "RMBS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.723Z"
+    "updatedAt": "2026-12-07T18:17:43.787Z"
   },
   "AVGO-": {
     "ticker": "AVGO-",
     "name": "AVGO-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:11.142Z"
+    "updatedAt": "2026-12-07T18:17:39.540Z"
   },
   "AGLT": {
     "ticker": "AGLT",
     "name": "AGLT",
     "quote": {
-      "c": 8.54,
-      "d": 1.8899999999999988,
-      "dp": 28.42105263157893,
-      "pc": 6.65,
+      "c": 8.935,
+      "d": 0.8150000000000013,
+      "dp": 10.036945812807899,
+      "pc": 8.12,
       "currency": "USD",
       "symbol": "AGLT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.456Z"
+    "updatedAt": "2026-12-07T18:17:41.583Z"
   },
   "AMS": {
     "ticker": "AMS",
     "name": "AMS",
     "quote": {
-      "c": 0.98,
-      "d": 0.010000000000000009,
-      "dp": 1.0309278350515474,
-      "pc": 0.97,
+      "c": 0.9604,
+      "d": 0.00040000000000006697,
+      "dp": 0.041666666666673645,
+      "pc": 0.96,
       "currency": "USD",
       "symbol": "AMS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T15:02:47.000Z"
+      "marketTime": "2026-12-07T18:10:11.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.584Z"
+    "updatedAt": "2026-12-07T18:17:43.497Z"
   },
   "HTX": {
     "ticker": "HTX",
     "name": "HTX",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.166Z"
+    "updatedAt": "2026-12-07T18:17:41.067Z"
   },
   "SUN": {
     "ticker": "SUN",
     "name": "SUN",
     "quote": {
-      "c": 64.95,
-      "d": 2.1400000000000006,
-      "dp": 3.407100780130553,
-      "pc": 62.81,
+      "c": 64.915,
+      "d": 2.335000000000008,
+      "dp": 3.731224033237469,
+      "pc": 62.58,
       "currency": "USD",
       "symbol": "SUN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:09:29.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:13.504Z"
+    "updatedAt": "2026-12-07T18:17:43.323Z"
   },
   "WIN": {
     "ticker": "WIN",
     "name": "WIN",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.396Z"
+    "updatedAt": "2026-12-07T18:17:43.152Z"
   },
   "USDD": {
     "ticker": "USDD",
     "name": "USDD",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:09.669Z"
+    "updatedAt": "2026-12-07T18:17:37.165Z"
   },
   "JBL-": {
     "ticker": "JBL-",
     "name": "JBL-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.348Z"
+    "updatedAt": "2026-12-07T18:17:43.068Z"
   },
   "AMKR": {
     "ticker": "AMKR",
     "name": "AMKR",
     "quote": {
-      "c": 33.31,
-      "d": -1.019999999999996,
-      "dp": -2.971162248762004,
-      "pc": 34.33,
+      "c": 31.77,
+      "d": -3.830000000000002,
+      "dp": -10.75842696629214,
+      "pc": 35.6,
       "currency": "USD",
       "symbol": "AMKR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:27.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.195Z"
+    "updatedAt": "2026-12-07T18:17:36.397Z"
   },
   "APPL": {
     "ticker": "APPL",
     "name": "APPL",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.082Z"
+    "updatedAt": "2026-12-07T18:17:42.622Z"
   },
   "AEVA-": {
     "ticker": "AEVA-",
     "name": "AEVA-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:13.130Z"
+    "updatedAt": "2026-12-07T18:17:42.696Z"
   },
   "SLNH": {
     "ticker": "SLNH",
     "name": "SLNH",
     "quote": {
-      "c": 0.353,
-      "d": 0.04299999999999998,
-      "dp": 13.870967741935477,
-      "pc": 0.31,
+      "c": 0.357,
+      "d": 0.03699999999999998,
+      "dp": 11.562499999999993,
+      "pc": 0.32,
       "currency": "USD",
       "symbol": "SLNH",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.990Z"
+    "updatedAt": "2026-12-07T18:17:42.471Z"
   },
   "ANT": {
     "ticker": "ANT",
     "name": "ANT",
     "quote": {
-      "c": 126,
-      "d": 34.120000000000005,
-      "dp": 37.1353939921637,
-      "pc": 91.88,
+      "c": 117.395,
+      "d": 10.944999999999993,
+      "dp": 10.281822451855325,
+      "pc": 106.45,
       "currency": "USD",
       "symbol": "ANT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:35.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.780Z"
+    "updatedAt": "2026-12-07T18:17:35.763Z"
   },
   "LWLG": {
     "ticker": "LWLG",
     "name": "LWLG",
     "quote": {
-      "c": 3.22,
-      "d": 0.29000000000000004,
-      "dp": 9.897610921501707,
-      "pc": 2.93,
+      "c": 3.01,
+      "d": -0.18000000000000016,
+      "dp": -5.642633228840131,
+      "pc": 3.19,
       "currency": "USD",
       "symbol": "LWLG",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:16:25.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.650Z"
+    "updatedAt": "2026-12-07T18:17:41.943Z"
   },
   "TSEM-": {
     "ticker": "TSEM-",
     "name": "TSEM-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:09.582Z"
+    "updatedAt": "2026-12-07T18:17:36.953Z"
   },
   "BRUN": {
     "ticker": "BRUN",
     "name": "BRUN",
     "quote": {
-      "c": 4.38,
-      "d": 0.7799999999999998,
-      "dp": 21.66666666666666,
-      "pc": 3.6,
+      "c": 3.835,
+      "d": -0.4450000000000003,
+      "dp": -10.39719626168225,
+      "pc": 4.28,
       "currency": "USD",
       "symbol": "BRUN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.849Z"
+    "updatedAt": "2026-12-07T18:17:42.242Z"
   },
   "ETH": {
     "ticker": "ETH",
     "name": "ETH",
     "quote": {
-      "c": 14.63,
-      "d": -1.3199999999999985,
-      "dp": -8.275862068965509,
-      "pc": 15.95,
+      "c": 13.975,
+      "d": -1.575000000000001,
+      "dp": -10.128617363344059,
+      "pc": 15.55,
       "currency": "USD",
       "symbol": "ETH",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:32.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.601Z"
+    "updatedAt": "2026-12-07T18:17:38.759Z"
   },
   "USDC": {
     "ticker": "USDC",
@@ -3566,232 +3566,232 @@
       "source": "Yahoo Finance",
       "marketTime": "2026-12-04T21:00:00.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.692Z"
+    "updatedAt": "2026-12-07T18:17:38.910Z"
   },
   "USDS": {
     "ticker": "USDS",
     "name": "USDS",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.737Z"
+    "updatedAt": "2026-12-07T18:17:38.983Z"
   },
   "AEHR-": {
     "ticker": "AEHR-",
     "name": "AEHR-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.606Z"
+    "updatedAt": "2026-12-07T18:17:41.802Z"
   },
   "WLFI": {
     "ticker": "WLFI",
     "name": "WLFI",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.123Z"
+    "updatedAt": "2026-12-07T18:17:40.989Z"
   },
   "NET": {
     "ticker": "NET",
     "name": "NET",
     "quote": {
-      "c": 384.01,
-      "d": 87.21999999999997,
-      "dp": 29.38778260723069,
-      "pc": 296.79,
+      "c": 366.68,
+      "d": 34.93000000000001,
+      "dp": 10.529012810851547,
+      "pc": 331.75,
       "currency": "USD",
       "symbol": "NET",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:01:28.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.829Z"
+    "updatedAt": "2026-12-07T18:17:35.849Z"
   },
   "ATS": {
     "ticker": "ATS",
     "name": "ATS",
     "quote": {
-      "c": 18.2,
-      "d": 0.25,
-      "dp": 1.392757660167131,
-      "pc": 17.95,
+      "c": 17.43,
+      "d": -0.6400000000000006,
+      "dp": -3.541781959048149,
+      "pc": 18.07,
       "currency": "USD",
       "symbol": "ATS",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:15:34.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.217Z"
+    "updatedAt": "2026-12-07T18:17:41.144Z"
   },
   "NOW": {
     "ticker": "NOW",
     "name": "NOW",
     "quote": {
-      "c": 84.46,
-      "d": -8.340000000000003,
-      "dp": -8.987068965517246,
-      "pc": 92.8,
+      "c": 83.78,
+      "d": -6.900000000000006,
+      "dp": -7.609175121305696,
+      "pc": 90.68,
       "currency": "USD",
       "symbol": "NOW",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.265Z"
+    "updatedAt": "2026-12-07T18:17:41.222Z"
   },
   "CRWD-": {
     "ticker": "CRWD-",
     "name": "CRWD-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:12.311Z"
+    "updatedAt": "2026-12-07T18:17:41.293Z"
   },
   "DUOL": {
     "ticker": "DUOL",
     "name": "DUOL",
     "quote": {
-      "c": 161.3,
-      "d": 5.960000000000008,
-      "dp": 3.8367452040685,
-      "pc": 155.34,
+      "c": 164.28,
+      "d": 12.550000000000011,
+      "dp": 8.271271337243796,
+      "pc": 151.73,
       "currency": "USD",
       "symbol": "DUOL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:15:49.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.359Z"
+    "updatedAt": "2026-12-07T18:17:41.436Z"
   },
   "GLXY": {
     "ticker": "GLXY",
     "name": "GLXY",
     "quote": {
-      "c": 10.36,
-      "d": -1.33,
-      "dp": -11.377245508982037,
-      "pc": 11.69,
+      "c": 9.98,
+      "d": -1.9100000000000001,
+      "dp": -16.063919259882255,
+      "pc": 11.89,
       "currency": "USD",
       "symbol": "GLXY",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:12.077Z"
+    "updatedAt": "2026-12-07T18:17:40.917Z"
   },
   "GE": {
     "ticker": "GE",
     "name": "GE",
     "quote": {
-      "c": 336.82,
-      "d": 12.879999999999995,
-      "dp": 3.9760449465950467,
-      "pc": 323.94,
+      "c": 329.41,
+      "d": -2.2899999999999636,
+      "dp": -0.6903828760928441,
+      "pc": 331.7,
       "currency": "USD",
       "symbol": "GE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:31.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.359Z"
+    "updatedAt": "2026-12-07T18:17:39.815Z"
   },
   "TWST": {
     "ticker": "TWST",
     "name": "TWST",
     "quote": {
-      "c": 110.08,
-      "d": 0.20000000000000284,
-      "dp": 0.18201674554059233,
-      "pc": 109.88,
+      "c": 107.255,
+      "d": -9.295000000000002,
+      "dp": -7.975117975117977,
+      "pc": 116.55,
       "currency": "USD",
       "symbol": "TWST",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:13:43.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.940Z"
+    "updatedAt": "2026-12-07T18:17:40.682Z"
   },
   "ESMT-": {
     "ticker": "ESMT-",
     "name": "ESMT-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:11.513Z"
+    "updatedAt": "2026-12-07T18:17:40.054Z"
   },
   "FLY": {
     "ticker": "FLY",
     "name": "FLY",
     "quote": {
-      "c": 21.45,
-      "d": 2.009999999999998,
-      "dp": 10.339506172839496,
-      "pc": 19.44,
+      "c": 20.74,
+      "d": 0.6799999999999997,
+      "dp": 3.389830508474575,
+      "pc": 20.06,
       "currency": "USD",
       "symbol": "FLY",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.561Z"
+    "updatedAt": "2026-12-07T18:17:40.128Z"
   },
   "LUNR": {
     "ticker": "LUNR",
     "name": "LUNR",
     "quote": {
-      "c": 10.47,
-      "d": 0.47000000000000064,
-      "dp": 4.700000000000006,
-      "pc": 10,
+      "c": 9.719,
+      "d": -1.2410000000000014,
+      "dp": -11.32299270072994,
+      "pc": 10.96,
       "currency": "USD",
       "symbol": "LUNR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:37.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.610Z"
+    "updatedAt": "2026-12-07T18:17:40.213Z"
   },
   "LMT": {
     "ticker": "LMT",
     "name": "LMT",
     "quote": {
-      "c": 627.11,
-      "d": 21.230000000000018,
-      "dp": 3.5039941902687035,
-      "pc": 605.88,
+      "c": 615.405,
+      "d": 4.7549999999999955,
+      "dp": 0.778678457381478,
+      "pc": 610.65,
       "currency": "USD",
       "symbol": "LMT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:16:53.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.693Z"
+    "updatedAt": "2026-12-07T18:17:40.327Z"
   },
   "NOC": {
     "ticker": "NOC",
     "name": "NOC",
     "quote": {
-      "c": 586.8,
-      "d": 25.329999999999927,
-      "dp": 4.511371934386508,
-      "pc": 561.47,
+      "c": 580.2,
+      "d": 21.610000000000014,
+      "dp": 3.8686693281297577,
+      "pc": 558.59,
       "currency": "USD",
       "symbol": "NOC",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:25.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.797Z"
+    "updatedAt": "2026-12-07T18:17:40.426Z"
   },
   "VOYG": {
     "ticker": "VOYG",
     "name": "VOYG",
     "quote": {
-      "c": 21.46,
-      "d": 2.039999999999999,
-      "dp": 10.504634397528315,
+      "c": 20.77,
+      "d": 1.3499999999999979,
+      "dp": 6.951596292481965,
       "pc": 19.42,
       "currency": "USD",
       "symbol": "VOYG",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:16:07.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.848Z"
+    "updatedAt": "2026-12-07T18:17:40.502Z"
   },
   "RDW": {
     "ticker": "RDW",
     "name": "RDW",
     "quote": {
-      "c": 6.86,
-      "d": 0.4300000000000006,
-      "dp": 6.687402799377925,
-      "pc": 6.43,
+      "c": 6.545,
+      "d": -0.1850000000000005,
+      "dp": -2.748885586924227,
+      "pc": 6.73,
       "currency": "USD",
       "symbol": "RDW",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:36.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.893Z"
+    "updatedAt": "2026-12-07T18:17:40.579Z"
   },
   "SOL": {
     "ticker": "SOL",
@@ -3806,198 +3806,198 @@
       "source": "Yahoo Finance",
       "marketTime": null
     },
-    "updatedAt": "2026-12-07T05:55:11.235Z"
+    "updatedAt": "2026-12-07T18:17:39.684Z"
   },
   "AMBA": {
     "ticker": "AMBA",
     "name": "AMBA",
     "quote": {
-      "c": 35.47,
-      "d": 0.22999999999999687,
-      "dp": 0.652667423382511,
-      "pc": 35.24,
+      "c": 32.3,
+      "d": -4.160000000000004,
+      "dp": -11.409764125068577,
+      "pc": 36.46,
       "currency": "USD",
       "symbol": "AMBA",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:12.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.068Z"
+    "updatedAt": "2026-12-07T18:17:37.857Z"
   },
   "IBM": {
     "ticker": "IBM",
     "name": "IBM",
     "quote": {
-      "c": 270.61,
-      "d": 22.53,
-      "dp": 9.081747823282813,
-      "pc": 248.08,
+      "c": 269.015,
+      "d": 23.774999999999977,
+      "dp": 9.69458489642798,
+      "pc": 245.24,
       "currency": "USD",
       "symbol": "IBM",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:03.000Z"
+      "marketTime": "2026-12-07T18:17:18.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:11.092Z"
+    "updatedAt": "2026-12-07T18:17:39.464Z"
   },
   "SHOP": {
     "ticker": "SHOP",
     "name": "SHOP",
     "quote": {
-      "c": 141.67,
-      "d": -0.11000000000001364,
-      "dp": -0.07758499083087435,
-      "pc": 141.78,
+      "c": 150.52,
+      "d": 13.659999999999997,
+      "dp": 9.981002484290512,
+      "pc": 136.86,
       "currency": "USD",
       "symbol": "SHOP",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:38.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.960Z"
+    "updatedAt": "2026-12-07T18:17:39.249Z"
   },
   "BE-": {
     "ticker": "BE-",
     "name": "BE-",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:10.352Z"
+    "updatedAt": "2026-12-07T18:17:38.312Z"
   },
   "P": {
     "ticker": "P",
     "name": "P",
     "quote": {
-      "c": 112.41,
-      "d": 10.950000000000003,
-      "dp": 10.792430514488471,
-      "pc": 101.46,
+      "c": 108.23,
+      "d": 2.0799999999999983,
+      "dp": 1.9594912859161546,
+      "pc": 106.15,
       "currency": "USD",
       "symbol": "P",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:03:22.000Z"
+      "marketTime": "2026-12-07T18:16:42.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.216Z"
+    "updatedAt": "2026-12-07T18:17:38.088Z"
   },
   "HPE": {
     "ticker": "HPE",
     "name": "HPE",
     "quote": {
-      "c": 46.22,
-      "d": 3.460000000000001,
-      "dp": 8.091674462114128,
-      "pc": 42.76,
+      "c": 44.281,
+      "d": -0.3689999999999998,
+      "dp": -0.8264277715565505,
+      "pc": 44.65,
       "currency": "USD",
       "symbol": "HPE",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:02:49.000Z"
+      "marketTime": "2026-12-07T18:17:24.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:10.020Z"
+    "updatedAt": "2026-12-07T18:17:37.778Z"
   },
   "AIXA": {
     "ticker": "AIXA",
     "name": "AIXA",
     "quote": null,
-    "updatedAt": "2026-12-07T05:55:08.268Z"
+    "updatedAt": "2026-12-07T18:17:34.908Z"
   },
   "PANW": {
     "ticker": "PANW",
     "name": "PANW",
     "quote": {
-      "c": 466.61,
-      "d": 99.85000000000002,
-      "dp": 27.224888210273757,
-      "pc": 366.76,
+      "c": 453.62,
+      "d": 49.660000000000025,
+      "dp": 12.293296365976836,
+      "pc": 403.96,
       "currency": "USD",
       "symbol": "PANW",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:33.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.812Z"
+    "updatedAt": "2026-12-07T18:17:37.392Z"
   },
   "CRCL": {
     "ticker": "CRCL",
     "name": "CRCL",
     "quote": {
-      "c": 44.7,
-      "d": -4.589999999999996,
-      "dp": -9.312233718807054,
-      "pc": 49.29,
+      "c": 46.135,
+      "d": -2.2150000000000034,
+      "dp": -4.581178903826274,
+      "pc": 48.35,
       "currency": "USD",
       "symbol": "CRCL",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:08.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.876Z"
+    "updatedAt": "2026-12-07T18:17:35.922Z"
   },
   "MSTR": {
     "ticker": "MSTR",
     "name": "MSTR",
     "quote": {
-      "c": 64.4,
-      "d": -17.22,
-      "dp": -21.097770154373926,
-      "pc": 81.62,
+      "c": 64.59,
+      "d": -14.959999999999994,
+      "dp": -18.805782526712754,
+      "pc": 79.55,
       "currency": "USD",
       "symbol": "MSTR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:32.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.644Z"
+    "updatedAt": "2026-12-07T18:17:35.531Z"
   },
   "TXN": {
     "ticker": "TXN",
     "name": "TXN",
     "quote": {
-      "c": 282.19,
-      "d": 0.339999999999975,
-      "dp": 0.12063154160013304,
-      "pc": 281.85,
+      "c": 272.8,
+      "d": -11.639999999999986,
+      "dp": -4.092251441428767,
+      "pc": 284.44,
       "currency": "USD",
       "symbol": "TXN",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:15.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:09.274Z"
+    "updatedAt": "2026-12-07T18:17:36.506Z"
   },
   "USAR": {
     "ticker": "USAR",
     "name": "USAR",
     "quote": {
-      "c": 7.51,
-      "d": 0.8049999999999997,
-      "dp": 12.00596569724086,
-      "pc": 6.705,
+      "c": 6.735,
+      "d": -0.01499999999999968,
+      "dp": -0.2222222222222175,
+      "pc": 6.75,
       "currency": "USD",
       "symbol": "USAR",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:00.000Z"
+      "marketTime": "2026-12-07T18:17:19.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.359Z"
+    "updatedAt": "2026-12-07T18:17:35.069Z"
   },
   "QNT": {
     "ticker": "QNT",
     "name": "QNT",
     "quote": {
-      "c": 51.52,
-      "d": 17.5,
-      "dp": 51.440329218106996,
-      "pc": 34.02,
+      "c": 52.24,
+      "d": 15.29,
+      "dp": 41.38024357239512,
+      "pc": 36.95,
       "currency": "USD",
       "symbol": "QNT",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:01.000Z"
+      "marketTime": "2026-12-07T18:17:18.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.453Z"
+    "updatedAt": "2026-12-07T18:17:35.226Z"
   },
   "INFQ": {
     "ticker": "INFQ",
     "name": "INFQ",
     "quote": {
-      "c": 9.19,
-      "d": 2.1399999999999997,
-      "dp": 30.35460992907801,
-      "pc": 7.05,
+      "c": 9.055,
+      "d": 1.7749999999999995,
+      "dp": 24.381868131868124,
+      "pc": 7.28,
       "currency": "USD",
       "symbol": "INFQ",
       "source": "Yahoo Finance",
-      "marketTime": "2026-12-04T21:00:02.000Z"
+      "marketTime": "2026-12-07T18:17:23.000Z"
     },
-    "updatedAt": "2026-12-07T05:55:08.498Z"
+    "updatedAt": "2026-12-07T18:17:35.301Z"
   }
 }
